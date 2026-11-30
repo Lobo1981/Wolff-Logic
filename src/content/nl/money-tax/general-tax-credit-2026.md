@@ -16,7 +16,7 @@ sources:
     url: "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/heffingskortingen"
   - label: "Rijksoverheid: What is a heffingskorting?"
     url: "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/vraag-en-antwoord/inkomstenbelasting/wat-is-een-heffingskorting-en-welke-heffingskortingen-zijn-er"
-draft: true
+draft: false
 ---
 
 The Dutch tax office knocks up to **€3,115 a year** off your tax. It's called the **algemene heffingskorting**, the general tax credit, and every taxpayer gets it. If you're employed, it's built into your salary: your main employer applies it every month (the *loonheffingskorting*), so you never see it as a separate payment. It's just lower tax.

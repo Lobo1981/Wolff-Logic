@@ -15,7 +15,7 @@ sources:
     url: "https://www.svb.nl/en/child-benefit/amounts-and-payment-dates/child-benefit-amounts"
   - label: "SVB (Dutch): Bedragen kinderbijslag"
     url: "https://www.svb.nl/nl/kinderbijslag/bedragen-betaaldagen/bedragen-kinderbijslag.html"
-draft: true
+draft: false
 ---
 
 If you raise children in the Netherlands, the government helps pay for them. It's called **kinderbijslag** (child benefit), and it's paid for every child under 18. It doesn't matter how much you earn: there's no income test. The **SVB** (*Sociale Verzekeringsbank*) pays it every quarter, for each child.

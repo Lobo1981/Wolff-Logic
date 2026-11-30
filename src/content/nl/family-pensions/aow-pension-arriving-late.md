@@ -16,7 +16,7 @@ sources:
     url: "https://www.svb.nl/en/aow-pension/what-is-aow/building-up-an-aow-pension"
   - label: "SVB: AOW pension rates"
     url: "https://www.svb.nl/en/aow-pension/aow-pension-rates/aow-pension-rates"
-draft: true
+draft: false
 ---
 
 The Netherlands has a state pension called the **AOW**. You build **2%** of a full AOW for every year you live here, and it takes **50 years** to reach 100%. Every year you weren't insured costs you 2%, for life. So the later you arrive, the smaller your AOW.

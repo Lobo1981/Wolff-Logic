@@ -16,7 +16,7 @@ sources:
     url: "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/heffingskortingen"
   - label: "Raisin: Belastingtarieven en -schijven 2026"
     url: "https://www.raisin.com/nl-nl/belasting/belastingschijven-2026/"
-draft: true
+draft: false
 ---
 
 Earn over **€78,426**, and the tax office takes almost half. Dutch income tax is progressive: the more you earn, the higher the rate on each extra euro. Cross €78,426 in 2026 and every euro above it is taxed at **49.5%**. By then the general tax credit, worth up to €3,115, is gone too.

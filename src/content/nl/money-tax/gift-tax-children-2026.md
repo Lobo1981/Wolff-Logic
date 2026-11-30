@@ -15,7 +15,7 @@ sources:
     url: "https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken"
   - label: "Belastingdienst: Gift tax rates 2026"
     url: "https://belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tarieven-schenkbelasting"
-draft: true
+draft: false
 ---
 
 Your parents can give you **€6,908 tax-free** every year. In the Netherlands, gifts from parents to a child are exempt from gift tax up to that amount per child, per calendar year. Stay under the limit and there's no form to fill in.

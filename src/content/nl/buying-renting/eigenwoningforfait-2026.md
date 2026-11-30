@@ -15,7 +15,7 @@ sources:
     url: "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait"
   - label: "Consumentenbond: Eigenwoningforfait"
     url: "https://www.consumentenbond.nl/belastingaangifte/eigenwoningforfait"
-draft: true
+draft: false
 ---
 
 You pay **tax on your own house**. In the Netherlands the tax office treats owning the home you live in as a source of income. It's called the **eigenwoningforfait**: a percentage of your home's WOZ value is added to your income every year. The bigger the house, the bigger the amount.

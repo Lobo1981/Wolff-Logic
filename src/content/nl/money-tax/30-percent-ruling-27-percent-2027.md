@@ -15,7 +15,7 @@ sources:
     url: "https://business.gov.nl/amendments/30-percent-ruling-compensation-down-to-27-percent/"
   - label: "Randstad: expatregeling (salary norms and transitional rules)"
     url: "https://www.randstad.nl/werkgevers/hr-wet-en-regelgeving/arbeidsvoorwaarden-en-belonen/belonen/expatregeling"
-draft: true
+draft: false
 ---
 
 The **30% ruling is shrinking**. The ruling (officially the *expatregeling*) lets your employer pay up to 30% of your salary tax-free, as compensation for the extra costs of moving here to work. From **1 January 2027** the maximum becomes **27%**. It is granted for up to 5 years.

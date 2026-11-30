@@ -17,7 +17,7 @@ sources:
     url: "https://www.anwb.nl/energie/energiebelasting"
   - label: "Rijksoverheid: how your energy bill is built up"
     url: "https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/opbouw-energierekening"
-draft: true
+draft: false
 ---
 
 The government gives you **€629 back on energy**, automatically. Every home in the Netherlands with an electricity connection gets a fixed discount on its energy bill: the **vermindering energiebelasting**, the energy tax reduction. It just appears on your bill. No forms, no application, no income test.

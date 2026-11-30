@@ -15,7 +15,7 @@ sources:
     url: "https://persportaal.anp.nl/artikel/2a4d485f-4c7b-4b65-99f2-7c5c28a02cb7/uitdagingen-leiden-tot-hogere-belastingen-voor-het-werk-van-de-waterschappen"
   - label: "Business.gov.nl: municipal and water authority taxes"
     url: "https://business.gov.nl/finance-and-taxes/filing-tax-returns/municipal-and-regional-water-authority-taxes/"
-draft: true
+draft: false
 ---
 
 You pay **€511 a year for rain**. It sounds like a joke, but it's real. The *waterschapsbelasting* is the tax your **water board** (*waterschap*) charges for keeping the Netherlands dry: pumping water, maintaining dikes, cleaning wastewater. Every household pays, based on the size of the household and, for owners, the value of the home.

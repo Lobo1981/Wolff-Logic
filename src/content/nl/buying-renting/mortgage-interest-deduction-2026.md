@@ -17,7 +17,7 @@ sources:
     url: "https://www.consumentenbond.nl/belastingaangifte/eigenwoningforfait"
   - label: "Raisin: Belastingtarieven en -schijven 2026"
     url: "https://www.raisin.com/nl-nl/belasting/belastingschijven-2026/"
-draft: true
+draft: false
 ---
 
 Your mortgage deduction stops at **37.56%**. In the Netherlands you can deduct the interest on your mortgage from your taxable income (*hypotheekrenteaftrek*). But since 2014 the maximum deduction rate has been cut every year, and in 2026 it's capped at **37.56%**, the rate of the second tax bracket.
