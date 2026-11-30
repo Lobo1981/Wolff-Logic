@@ -2,6 +2,7 @@
 import Base from './Base.astro';
 import TldrBox from '../components/TldrBox.astro';
 import VideoEmbed from '../components/VideoEmbed.astro';
+import InstagramEmbed from '../components/InstagramEmbed.astro';
 import EtsyCta from '../components/EtsyCta.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
 import EmailSignup from '../components/EmailSignup.astro';
@@ -17,6 +18,10 @@ const url = new URL(Astro.url.pathname, SITE.url).href;
 const fmt = (date: Date) => date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const lastUpdated = d.updated ?? d.published;
 const [firstProduct, ...moreProducts] = d.products;
+// Which video plays on the page: `mainVideo` if set, else YouTube when there is one (Google can index it), else Instagram.
+const main = d.mainVideo ?? (d.youtubeId ? 'youtube' : d.instagramUrl ? 'instagram' : undefined);
+const showYouTube = main === 'youtube' && !!d.youtubeId;
+const showInstagram = main === 'instagram' && !!d.instagramUrl;
 
 const jsonLd = [
   {
@@ -29,7 +34,7 @@ const jsonLd = [
     mainEntityOfPage: url,
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
-    ...(d.youtubeId && {
+    ...(showYouTube && {
       video: {
         '@type': 'VideoObject',
         name: d.title,
@@ -63,9 +68,10 @@ const jsonLd = [
     </p>
 
     <TldrBox items={d.tldr} year={d.taxYear} />
-    {d.youtubeId && <VideoEmbed id={d.youtubeId} title={d.title} />}
-    {!d.youtubeId && d.instagramUrl && (
-      <p class="small"><a href={d.instagramUrl} rel="noopener" target="_blank">▶ Watch the 60-second version on Instagram</a></p>
+    {showYouTube && <VideoEmbed id={d.youtubeId!} title={d.title} />}
+    {showInstagram && <InstagramEmbed url={d.instagramUrl!} title={d.title} />}
+    {showYouTube && d.instagramUrl && (
+      <p class="ig-links small"><a href={d.instagramUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a> · <a href={SITE.instagram} rel="noopener" target="_blank">Follow @wolff.logic</a></p>
     )}
     {firstProduct && <EtsyCta product={firstProduct} />}
 

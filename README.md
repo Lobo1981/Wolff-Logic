@@ -26,6 +26,14 @@ Pillars: `money-tax`, `buying-renting`, `family-pensions`. Tools are pages in `s
 3. Fill the frontmatter: `tldr` (3–4 key numbers), `youtubeId`, `products`, `affiliates`, `sources`.
 4. Set `draft: false`, commit, push → live in about a minute.
 
+### Videos in articles
+- `instagramUrl:` → the Reel plays **on the page** after a tap. Nothing from Instagram/Meta loads before that tap,
+  so there are no cookies and no consent banner, and the page stays fast. A "Join the discussion / Follow" line goes under it.
+- Cover image: `npm run cover -- "path\to\reel.mp4" https://www.instagram.com/reel/CODE/` saves `public/images/reels/CODE.jpg`,
+  which is used automatically. No cover → branded Wolff Logic card.
+- `youtubeId:` (optional) → YouTube plays instead, because Google can show YouTube videos in search results; the Instagram link stays underneath.
+  Add `mainVideo: instagram` to force the Reel anyway.
+
 The layout adds everything else automatically: key-numbers box, click-to-play video, Etsy box after the summary and at the end,
 affiliate boxes (only those with a URL filled in), sources, disclaimer, newsletter, related articles, Article/Breadcrumb/Video schema, sitemap.
 

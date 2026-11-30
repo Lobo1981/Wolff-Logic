@@ -1,0 +1,54 @@
+---
+// Click-to-load Instagram Reel: nothing from Instagram/Meta loads (no cookies, no tracking)
+// until the visitor taps play. Then the Reel plays right here on the page.
+//
+// Cover image: put a file named after the Reel's code in public/images/reels/
+// (e.g. DAbC123xyz.jpg). `npm run cover -- <video.mp4> <reel-url>` makes one from your MP4.
+// No file → a branded Wolff Logic card is shown instead.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { SITE } from '../config/site';
+
+const { url, title } = Astro.props as { url: string; title: string };
+const code = url.match(/instagram\.com\/(?:[^/]+\/)?(?:reels?|p|tv)\/([A-Za-z0-9_-]+)/)?.[1];
+if (!code) throw new Error(`instagramUrl is not a Reel/post link: ${url}`);
+
+const cover = ['webp', 'jpg', 'jpeg', 'png']
+  .map((ext) => `/images/reels/${code}.${ext}`)
+  .find((p) => existsSync(join(process.cwd(), 'public', p)));
+const handle = SITE.instagram.match(/instagram\.com\/([^/?#]+)/)?.[1] ?? 'wolff.logic';
+const reelUrl = `https://www.instagram.com/reel/${code}/`;
+---
+<div class="video ig" data-ig={code}>
+  <button type="button" aria-label={`Play Reel on this page: ${title}`}>
+    {cover ? (
+      <img src={cover} alt="" loading="lazy" />
+    ) : (
+      <span class="ig-card">
+        <span class="ig-brand">Wolff Logic</span>
+        <span class="ig-title">{title}</span>
+        <span class="ig-handle">@{handle}</span>
+      </span>
+    )}
+    <span class="play">▶</span>
+  </button>
+  <p class="ig-note">Plays from Instagram when you tap it.</p>
+</div>
+<p class="ig-links small">
+  <a href={reelUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a>
+  · <a href={SITE.instagram} rel="noopener" target="_blank">Follow @{handle}</a>
+</p>
+<script>
+  document.querySelectorAll<HTMLElement>('.video[data-ig]').forEach((el) => {
+    el.querySelector('button')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.instagram.com/reel/${el.dataset.ig}/embed/`;
+      f.title = 'Instagram Reel';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; clipboard-write';
+      f.allowFullscreen = true;
+      f.loading = 'eager';
+      el.classList.add('loaded');
+      el.replaceChildren(f);
+    });
+  });
+</script>

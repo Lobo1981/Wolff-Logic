@@ -11,7 +11,8 @@ const articleSchema = z.object({
   taxYear: z.number().default(2026),
   tldr: z.array(z.string()).min(2).max(5), // the key-numbers box
   youtubeId: z.string().optional(), // e.g. "dQw4w9WgXcQ" from a Shorts URL
-  instagramUrl: z.string().url().optional(), // link to the Reel (not embedded: Instagram embeds set cookies)
+  instagramUrl: z.string().url().optional(), // the Reel; plays on the page after a tap (click-to-load, no cookies before that)
+  mainVideo: z.enum(['youtube', 'instagram']).optional(), // which one plays on the page; default: YouTube if set, else Instagram
   products: z.array(z.string()).default([]), // keys from PRODUCTS in src/config/site.ts
   affiliates: z.array(z.string()).default([]), // keys from AFFILIATES
   sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),

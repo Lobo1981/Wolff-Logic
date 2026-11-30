@@ -10,8 +10,10 @@ tldr:
   - "The single most important number, in <strong>bold</strong>."
   - "Who qualifies / the limit."
   - "The deadline or the trap."
-youtubeId: "PASTE_ID_FROM_YOUTUBE_SHORTS_URL"
-instagramUrl: "https://www.instagram.com/reel/XXXX/"
+instagramUrl: "https://www.instagram.com/reel/XXXX/" # plays on the page after a tap
+# youtubeId: "ID_FROM_YOUTUBE_URL" # optional; if set, YouTube plays instead (Google can index it)
+# mainVideo: instagram # optional; force Instagram even when youtubeId is set
+# Cover: npm run cover -- path/to/reel.mp4 https://www.instagram.com/reel/XXXX/
 products: ["toeslagen-planner"] # keys from src/config/site.ts → PRODUCTS
 affiliates: [] # keys from AFFILIATES, e.g. ["health-insurance", "bank"]
 sources:
