@@ -5,7 +5,7 @@ const p = PRODUCTS[product];
 if (!p) throw new Error(`Unknown product key "${product}". Add it to PRODUCTS in src/config/site.ts`);
 ---
 <aside class="cta">
-  <h3>{variant === 'compact' ? 'Want the full version?' : `Get the ${p.title}`}</h3>
+  <p class="cta-title">{variant === 'compact' ? 'Want the full version?' : `Get the ${p.title}`}</p>
   <p>{p.blurb}{p.price && <> · <strong>{p.price}</strong></>}</p>
   <a class="btn" href={p.url} rel="noopener" target="_blank">See it on Etsy →</a>
 </aside>
