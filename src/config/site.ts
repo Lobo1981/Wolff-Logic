@@ -41,8 +41,23 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
     url: 'https://www.etsy.com/listing/4600000805/kosten-koper-calculator-netherlands-true',
     blurb: 'Every buying cost line by line, multi-scenario comparison and the step-by-step checklist from bid to notary.',
   },
+  'tax-return-guide': {
+    title: 'Dutch Tax Return Guide for Expats',
+    url: 'https://www.etsy.com/listing/4596030411/dutch-tax-return-guide-expats',
+    blurb: 'Step-by-step walkthrough of the Dutch income tax return in plain English: brackets, credits and deductions.',
+  },
+  'thirty-ruling-guide': {
+    title: '30% Ruling Guide Netherlands',
+    url: 'https://www.etsy.com/listing/4595971220/30-percent-ruling-guide-netherlands',
+    blurb: 'The 30% (27% from 2027) ruling explained: who qualifies, the salary norms, the transitional rules and how to apply.',
+  },
+  'etsy-shop': {
+    title: 'Dutch expat planners & checklists',
+    url: 'https://www.etsy.com/shop/DeWolffDesigns',
+    blurb: 'Ready-to-use calculators, planners and checklists for life in the Netherlands, from the Wolff Logic team.',
+  },
 };
-// ⚠️ Check that the two descriptions above match what those listings actually sell.
+// ⚠️ Check that the descriptions above match what those listings actually sell.
 
 // Affiliates. Leave url empty until you're approved; empty entries are hidden automatically.
 export const AFFILIATES: Record<string, { title: string; url: string; blurb: string; cta: string }> = {
