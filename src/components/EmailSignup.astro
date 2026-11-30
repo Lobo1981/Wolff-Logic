@@ -1,0 +1,13 @@
+---
+import { NEWSLETTER } from '../config/site';
+---
+{NEWSLETTER.formAction && (
+  <section class="signup">
+    <h3 style="margin-top:0">Get rule changes in your inbox</h3>
+    <p class="muted">{NEWSLETTER.pitch}</p>
+    <form action={NEWSLETTER.formAction} method="post" target="_blank">
+      <input type="email" name={NEWSLETTER.emailField} required placeholder="you@example.com" aria-label="Email address" />
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </section>
+)}

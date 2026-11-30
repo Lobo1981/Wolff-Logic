@@ -1,0 +1,72 @@
+---
+import '../styles/global.css';
+import { SITE, ANALYTICS, COUNTRIES } from '../config/site';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+}
+const { title, description, lang = 'en', ogType = 'website', jsonLd, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const liveCountries = COUNTRIES.filter((c) => c.live);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta name="twitter:card" content="summary" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {ANALYTICS.cloudflareToken && (
+      <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: ANALYTICS.cloudflareToken })}></script>
+    )}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/"><img src="/favicon.svg" alt="" width="30" height="30" />{SITE.name}</a>
+        <nav class="nav" aria-label="Main">
+          {liveCountries.map((c) => <a href={`/${c.code}/`}>{c.flag} {c.name}</a>)}
+          <a href="/nl/tools/">Calculators</a>
+          <a href="/about/">About</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap cols">
+        <div>
+          <strong>{SITE.name}</strong><br />{SITE.tagline}<br />
+          <span class="small">General information, not personal tax or legal advice.</span>
+        </div>
+        <div>
+          <a href="/nl/">Netherlands hub</a><br />
+          <a href="/nl/tools/">Free calculators</a><br />
+          <a href="/es/">Spain (coming soon)</a>
+        </div>
+        <div>
+          <a href="/about/">About</a><br />
+          <a href="/disclaimer/">Disclaimer & affiliate disclosure</a><br />
+          <a href="/privacy/">Privacy</a><br />
+          <a href={SITE.instagram} rel="me">Instagram</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

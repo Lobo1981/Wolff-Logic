@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config/site';
+---
+<Base title="Privacy Policy" description="What data Wolff Logic collects (very little) and why.">
+  <div class="prose">
+    <h1>Privacy</h1>
+    <p class="muted small">Last updated: 30 November 2026</p>
+    <!-- ⚠️ Template. Review it, add your name/business details as data controller, and update it when you add ads or other tools. -->
+    <h2>Analytics</h2>
+    <p>We use Cloudflare Web Analytics, which does not use cookies or track you across sites. It records anonymous page views so we know which guides are useful.</p>
+    <h2>Calculators</h2>
+    <p>Calculators run entirely in your browser. Nothing you enter is sent to us or stored.</p>
+    <h2>Videos</h2>
+    <p>Videos load from YouTube (youtube-nocookie.com) only when you press play. YouTube's privacy policy applies from that moment.</p>
+    <h2>Newsletter</h2>
+    <p>If you subscribe, your email address is stored by our email provider and used only to send the newsletter. You can unsubscribe from any email.</p>
+    <h2>Affiliate links</h2>
+    <p>When you click an affiliate link, the partner site may set its own cookies to attribute the referral. Their privacy policy applies.</p>
+    <h2>Your rights (GDPR)</h2>
+    <p>You can ask to see or delete any data we hold about you{SITE.contactEmail ? <>: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></> : ''}.</p>
+  </div>
+</Base>

@@ -1,0 +1,8 @@
+---
+const { href, title, description, year } = Astro.props as { href: string; title: string; description: string; year?: number };
+---
+<a class="card" href={href}>
+  {year && <span class="badge">{year}</span>}
+  <h3 style="margin-top:8px">{title}</h3>
+  <p>{description}</p>
+</a>

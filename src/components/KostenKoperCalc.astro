@@ -1,0 +1,128 @@
+---
+// Kosten Koper quick estimator. All rates live in RATES below. Update once a year (each January).
+// 2026 figures checked Nov 2026 against Belastingdienst / Rijksoverheid.
+// NHG limit & fee: sources disagreed, so verify at nhg.nl before relying on them.
+const RATES = {
+  year: 2026,
+  ownerRate: 0.02, // overdrachtsbelasting, you live in it
+  otherRate: 0.08, // overdrachtsbelasting, you rent it out / not your main home (was 10.4% in 2025)
+  starterCap: 555000, // startersvrijstelling: market value must be ≤ this
+  nhgLimit: 470000, // VERIFY at nhg.nl
+  nhgFee: 0.004, // VERIFY: 0.4% of the loan
+  defaults: { notary: 1800, valuation: 800, advice: 3000, inspection: 450, interpreter: 250, bankGuaranteePct: 0.001 },
+};
+---
+<div class="calc" id="kk" data-rates={JSON.stringify(RATES)}>
+  <div class="field">
+    <label for="kk-price">Purchase price (koopsom)</label>
+    <input id="kk-price" type="number" inputmode="numeric" min="0" step="1000" value="425000" />
+  </div>
+
+  <div class="field">
+    <label for="kk-use">How will you use the home?</label>
+    <select id="kk-use">
+      <option value="own">I'll live in it (main residence)</option>
+      <option value="other">Rent out / second home / buying for my child</option>
+    </select>
+  </div>
+
+  <div class="field" id="kk-buyers-wrap">
+    <label for="kk-buyers">Who is buying?</label>
+    <select id="kk-buyers">
+      <option value="1-1">Just me, aged 18–34, never used the starter exemption</option>
+      <option value="1-0">Just me, 35+ or used it before</option>
+      <option value="2-2">Two of us, both qualify as starters</option>
+      <option value="2-1">Two of us, only one qualifies</option>
+      <option value="2-0">Two of us, neither qualifies</option>
+    </select>
+    <span class="hint">Starter exemption = 0% transfer tax, once in a lifetime, if you're 18–34 and the home is worth ≤ €{RATES.starterCap.toLocaleString('nl-NL')}.</span>
+  </div>
+
+  <div class="field">
+    <label for="kk-mortgage">Mortgage amount</label>
+    <input id="kk-mortgage" type="number" inputmode="numeric" min="0" step="1000" value="425000" />
+    <span class="hint">Dutch banks lend at most 100% of the home's value, so buying costs come from savings.</span>
+  </div>
+
+  <label class="check"><input type="checkbox" id="kk-nhg" checked /> <span>Use NHG (mortgage guarantee) if eligible</span></label>
+  <label class="check"><input type="checkbox" id="kk-interp" checked /> <span>I need a sworn interpreter at the notary (not fluent in Dutch)</span></label>
+  <label class="check"><input type="checkbox" id="kk-insp" checked /> <span>Structural survey (bouwkundige keuring)</span></label>
+  <label class="check"><input type="checkbox" id="kk-guar" /> <span>Bank guarantee instead of a 10% cash deposit</span></label>
+
+  <details class="advanced">
+    <summary>Adjust fees (notary, valuation, adviser…)</summary>
+    <div class="field"><label for="kk-notary">Notary: deed of transfer + mortgage deed + land registry</label><input id="kk-notary" type="number" value={RATES.defaults.notary} /></div>
+    <div class="field"><label for="kk-valuation">Valuation report (taxatie)</label><input id="kk-valuation" type="number" value={RATES.defaults.valuation} /></div>
+    <div class="field"><label for="kk-advice">Mortgage advice & arrangement</label><input id="kk-advice" type="number" value={RATES.defaults.advice} /></div>
+    <div class="field"><label for="kk-agent">Buyer's agent (aankoopmakelaar)</label><input id="kk-agent" type="number" value="0" /></div>
+  </details>
+
+  <div class="result" aria-live="polite">
+    <table><tbody id="kk-lines"></tbody><tfoot><tr class="total"><td>Total buying costs</td><td id="kk-total"></td></tr></tfoot></table>
+    <p id="kk-summary"></p>
+    <p class="note" id="kk-notes"></p>
+  </div>
+</div>
+
+<script>
+  const root = document.getElementById('kk')!;
+  const R = JSON.parse(root.dataset.rates!);
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const eur = (n: number) => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const num = (id: string) => Math.max(0, Number($<HTMLInputElement>(id).value) || 0);
+  const on = (id: string) => $<HTMLInputElement>(id).checked;
+
+  function calc() {
+    const price = num('kk-price');
+    const mortgage = num('kk-mortgage');
+    const use = $<HTMLSelectElement>('kk-use').value;
+    const [buyers, starters] = $<HTMLSelectElement>('kk-buyers').value.split('-').map(Number);
+    $('kk-buyers-wrap').style.display = use === 'own' ? '' : 'none';
+
+    const notes: string[] = [];
+    let tax: number;
+    if (use === 'other') {
+      tax = price * R.otherRate;
+      notes.push(`${R.otherRate * 100}% applies because you won't live in the home yourself.`);
+    } else {
+      const starterOk = price <= R.starterCap;
+      // Assumes equal ownership shares. Each qualifying buyer's share is exempt.
+      const exemptShare = starterOk ? starters / buyers : 0;
+      tax = price * R.ownerRate * (1 - exemptShare);
+      if (starters > 0 && !starterOk) notes.push(`No starter exemption: the price is above the €${R.starterCap.toLocaleString('nl-NL')} cap, and the exemption is then lost completely, not partially.`);
+      if (starters > 0 && starterOk && exemptShare < 1) notes.push('Only the qualifying buyer’s share (assumed 50%) is exempt.');
+    }
+
+    const nhgEligible = on('kk-nhg') && mortgage > 0 && price <= R.nhgLimit;
+    if (on('kk-nhg') && mortgage > 0 && !nhgEligible) notes.push(`NHG not possible: price above the ${R.year} limit of ${eur(R.nhgLimit)}.`);
+
+    const lines: [string, number][] = [
+      [`Transfer tax (overdrachtsbelasting)`, tax],
+      ['Notary & land registry', num('kk-notary')],
+      ['Valuation report', mortgage > 0 ? num('kk-valuation') : 0],
+      ['Mortgage advice', mortgage > 0 ? num('kk-advice') : 0],
+      ['NHG fee', nhgEligible ? mortgage * R.nhgFee : 0],
+      ['Sworn interpreter at notary', on('kk-interp') ? R.defaults.interpreter : 0],
+      ['Structural survey', on('kk-insp') ? R.defaults.inspection : 0],
+      ['Bank guarantee', on('kk-guar') ? price * R.defaults.bankGuaranteePct : 0],
+      ["Buyer's agent", num('kk-agent')],
+    ];
+    const total = lines.reduce((s, [, v]) => s + v, 0);
+    const shortfall = Math.max(0, price - mortgage);
+
+    $('kk-lines').innerHTML = lines
+      .filter(([, v], i) => v > 0 || i === 0) // always show transfer tax, even when €0
+      .map(([l, v]) => `<tr><td>${l}</td><td>${eur(v)}</td></tr>`)
+      .join('');
+    $('kk-total').textContent = eur(total);
+    $('kk-summary').innerHTML = price
+      ? `That's <strong>${(total / price * 100).toFixed(1)}%</strong> of the price. Cash you need from savings: <strong>${eur(total + shortfall)}</strong>${shortfall ? ` (buying costs + ${eur(shortfall)} not covered by the mortgage)` : ''}.`
+      : '';
+    notes.push('Financing costs (advice, valuation, NHG, mortgage deed) are usually tax-deductible in the year you buy; transfer tax is not.');
+    $('kk-notes').innerHTML = notes.map((n) => `• ${n}`).join('<br>');
+  }
+
+  root.addEventListener('input', calc);
+  root.addEventListener('change', calc);
+  calc();
+</script>

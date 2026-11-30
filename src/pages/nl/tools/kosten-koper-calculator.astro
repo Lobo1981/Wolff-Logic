@@ -1,0 +1,20 @@
+---
+import Base from '../../../layouts/Base.astro';
+import KostenKoperCalc from '../../../components/KostenKoperCalc.astro';
+import EtsyCta from '../../../components/EtsyCta.astro';
+import AffiliateBox from '../../../components/AffiliateBox.astro';
+const title = 'Kosten Koper Calculator 2026: What Does Buying a Dutch Home Really Cost?';
+const description = 'Free 2026 kosten koper calculator: transfer tax (0%, 2% or 8%), notary, valuation, NHG and adviser fees, plus how much cash you need.';
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Kosten Koper Calculator 2026', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } };
+---
+<Base title={title} description={description} lang="en-NL" jsonLd={jsonLd}>
+  <div class="prose">
+    <nav class="breadcrumbs"><a href="/nl/">Netherlands</a> › <a href="/nl/tools/">Tools</a></nav>
+    <h1>{title}</h1>
+    <p>"k.k." on a Dutch listing means <em>kosten koper</em>: <strong>you</strong> pay the buying costs on top of the price, and the bank won't lend them. Most buyers pay 2–6% extra. Here's your number.</p>
+    <KostenKoperCalc />
+    <p class="small muted">Ballpark estimate using 2026 rates. Fees vary by notary and adviser. Not financial advice. <a href="/nl/buying-renting/kosten-koper-2026/">How each cost works →</a></p>
+    <EtsyCta product="kosten-koper-calculator" />
+    <AffiliateBox keys={['mortgage-advice', 'wise']} />
+  </div>
+</Base>

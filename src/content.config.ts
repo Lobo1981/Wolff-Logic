@@ -1,0 +1,27 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// One collection per country. Folder = pillar: src/content/nl/<pillar>/<slug>.md
+const articleSchema = z.object({
+  title: z.string(), // H1 = the exact phrase people Google
+  description: z.string().max(170), // meta description, shown in Google results
+  published: z.coerce.date(),
+  updated: z.coerce.date().optional(),
+  taxYear: z.number().default(2026),
+  tldr: z.array(z.string()).min(2).max(5), // the key-numbers box
+  youtubeId: z.string().optional(), // e.g. "dQw4w9WgXcQ" from a Shorts URL
+  instagramUrl: z.string().url().optional(), // link to the Reel (not embedded: Instagram embeds set cookies)
+  products: z.array(z.string()).default([]), // keys from PRODUCTS in src/config/site.ts
+  affiliates: z.array(z.string()).default([]), // keys from AFFILIATES
+  sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+  draft: z.boolean().default(false),
+});
+
+export const collections = {
+  nl: defineCollection({
+    loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/nl' }),
+    schema: articleSchema,
+  }),
+  // es: defineCollection({ loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/es' }), schema: articleSchema }),
+};

@@ -1,0 +1,17 @@
+---
+import { AFFILIATES } from '../config/site';
+const { keys } = Astro.props as { keys: string[] };
+const items = keys.map((k) => AFFILIATES[k]).filter((a) => a && a.url);
+---
+{items.length > 0 && (
+  <section>
+    <h2>Useful next steps</h2>
+    {items.map((a) => (
+      <div class="aff">
+        <div><strong>{a.title}</strong><p>{a.blurb}</p></div>
+        <a class="btn secondary" href={a.url} rel="sponsored noopener" target="_blank">{a.cta}</a>
+      </div>
+    ))}
+    <p class="small muted">Some links are affiliate links: we may earn a commission at no cost to you. <a href="/disclaimer/">How we make money</a>.</p>
+  </section>
+)}

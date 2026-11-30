@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import EmailSignup from '../components/EmailSignup.astro';
+import { SITE, COUNTRIES } from '../config/site';
+import { getNlArticles, articleUrl } from '../lib/articles';
+const latest = (await getNlArticles()).slice(0, 6);
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, sameAs: [SITE.instagram, SITE.youtube].filter(Boolean) };
+---
+<Base title={SITE.name} description="Plain-English guides to expat taxes, allowances, housing and pensions, with free calculators. Netherlands now, Spain soon." jsonLd={jsonLd}>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Expat rules, explained in plain English.</h1>
+      <p>Tax, allowances, housing and pensions, with the actual numbers, worked examples and free calculators. No jargon, no 40-page government PDFs.</p>
+      <p><a class="btn" href="/nl/">Netherlands guides</a> <a class="btn secondary" href="/nl/tools/">Free calculators</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Choose your country</h2>
+      <div class="grid">
+        {COUNTRIES.map((c) => (
+          <a class="card" href={`/${c.code}/`}>
+            <span class="badge">{c.live ? 'Live' : 'Coming soon'}</span>
+            <h3 style="margin-top:8px">{c.flag} {c.name}</h3>
+            <p>{c.code === 'nl' ? 'Toeslagen, Box 3, kosten koper, AOW, 30% ruling and more.' : 'Beckham Law, NIE/TIE, autónomo quotas, Modelo 720.'}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Free calculators</h2>
+      <div class="grid">
+        <ArticleCard href="/nl/tools/kosten-koper-calculator/" title="Kosten Koper Calculator 2026" description="What buying a Dutch home really costs on top of the price, including the starter exemption." />
+      </div>
+    </section>
+
+    {latest.length > 0 && (
+      <section class="section">
+        <h2>Latest guides</h2>
+        <div class="grid">
+          {latest.map((a) => <ArticleCard href={articleUrl(a)} title={a.data.title} description={a.data.description} year={a.data.taxYear} />)}
+        </div>
+      </section>
+    )}
+    <EmailSignup />
+  </div>
+</Base>

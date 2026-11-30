@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config/site';
+---
+<Base title="About Wolff Logic" description="Who writes Wolff Logic, how we research Dutch rules, and how the site is funded.">
+  <div class="prose">
+    <h1>About {SITE.name}</h1>
+    <!-- ✏️ Write this in your own voice. Google and readers trust finance pages more when a real person stands behind them. -->
+    <p>Wolff Logic turns Dutch (and soon Spanish) government rules into plain English with real numbers. It started as <a href={SITE.instagram}>@wolff.logic</a> on Instagram.</p>
+    <h2>How we research</h2>
+    <p>Every figure comes from an official source (Belastingdienst, Dienst Toeslagen, Rijksoverheid, SVB, Huurcommissie), linked at the bottom of each guide. Pages show the tax year they cover and are reviewed every January, when most amounts change.</p>
+    <h2>How the site is funded</h2>
+    <p>Through our own planners on Etsy and some affiliate links. That never changes what we write. See the <a href="/disclaimer/">disclosure</a>.</p>
+    {SITE.contactEmail && <p>Spotted an error? <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>}
+  </div>
+</Base>

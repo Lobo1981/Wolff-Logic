@@ -1,0 +1,7 @@
+---
+const { items, year } = Astro.props as { items: string[]; year: number };
+---
+<aside class="tldr" aria-label="Key numbers">
+  <strong>Key numbers · {year}</strong>
+  <ul>{items.map((i) => <li set:html={i} />)}</ul>
+</aside>

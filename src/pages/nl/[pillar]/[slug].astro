@@ -1,0 +1,17 @@
+---
+import { render } from 'astro:content';
+import Article from '../../../layouts/Article.astro';
+import { getNlArticles, splitId } from '../../../lib/articles';
+
+export async function getStaticPaths() {
+  const all = await getNlArticles();
+  return all.map((entry) => {
+    const { pillar, slug } = splitId(entry.id);
+    const related = all.filter((a) => a.id !== entry.id && splitId(a.id).pillar === pillar).slice(0, 3);
+    return { params: { pillar, slug }, props: { entry, related } };
+  });
+}
+const { entry, related } = Astro.props;
+const { Content } = await render(entry);
+---
+<Article entry={entry} related={related}><Content /></Article>

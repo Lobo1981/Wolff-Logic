@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import EmailSignup from '../../components/EmailSignup.astro';
+import { PILLARS, type PillarKey } from '../../config/site';
+import { getNlArticles, splitId, articleUrl } from '../../lib/articles';
+const all = await getNlArticles();
+---
+<Base title="Netherlands Expat Guide 2026: Tax, Toeslagen, Housing & Pensions" description="Plain-English guides for expats in the Netherlands: toeslagen, Box 3, kosten koper, huurtoeslag, kinderopvang, AOW, with 2026 numbers and free calculators." lang="en-NL">
+  <div class="wrap">
+    <section class="hero">
+      <h1>🇳🇱 Living in the Netherlands</h1>
+      <p>The Dutch rules that cost or save you money, explained with 2026 numbers and real examples.</p>
+    </section>
+    {(Object.keys(PILLARS) as PillarKey[]).map((key) => {
+      const items = all.filter((a) => splitId(a.id).pillar === key).slice(0, 6);
+      return (
+        <section class="section">
+          <h2><a href={`/nl/${key}/`} style="text-decoration:none">{PILLARS[key].icon} {PILLARS[key].title} →</a></h2>
+          <p class="muted">{PILLARS[key].blurb}</p>
+          {items.length ? (
+            <div class="grid">{items.map((a) => <ArticleCard href={articleUrl(a)} title={a.data.title} description={a.data.description} />)}</div>
+          ) : <p class="muted small">Guides coming soon.</p>}
+        </section>
+      );
+    })}
+    <section class="section">
+      <h2><a href="/nl/tools/" style="text-decoration:none">🧮 Tools & Calculators →</a></h2>
+      <div class="grid">
+        <ArticleCard href="/nl/tools/kosten-koper-calculator/" title="Kosten Koper Calculator 2026" description="Transfer tax, notary, NHG and adviser costs in one estimate." />
+      </div>
+    </section>
+    <EmailSignup />
+  </div>
+</Base>

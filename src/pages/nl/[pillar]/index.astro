@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import { PILLARS, type PillarKey } from '../../../config/site';
+import { getNlArticles, splitId, articleUrl } from '../../../lib/articles';
+
+export async function getStaticPaths() {
+  const all = await getNlArticles();
+  return (Object.keys(PILLARS) as PillarKey[]).map((pillar) => ({
+    params: { pillar },
+    props: { pillar, articles: all.filter((a) => splitId(a.id).pillar === pillar) },
+  }));
+}
+const { pillar, articles } = Astro.props;
+const info = PILLARS[pillar];
+---
+<Base title={`${info.title} in the Netherlands`} description={`${info.blurb} Plain-English guides for expats, updated for 2026.`} lang="en-NL">
+  <div class="wrap">
+    <nav class="breadcrumbs"><a href="/nl/">Netherlands</a> › {info.title}</nav>
+    <section class="hero" style="padding-top:24px">
+      <h1>{info.icon} {info.title}</h1>
+      <p>{info.blurb}</p>
+    </section>
+    {articles.length ? (
+      <div class="grid">
+        {articles.map((a) => <ArticleCard href={articleUrl(a)} title={a.data.title} description={a.data.description} year={a.data.taxYear} />)}
+      </div>
+    ) : <p class="muted">Guides coming soon.</p>}
+  </div>
+</Base>
