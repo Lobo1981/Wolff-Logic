@@ -8,6 +8,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { SITE } from '../config/site';
+import Icon from './Icon.astro';
 
 const { url, title } = Astro.props as { url: string; title: string };
 const code = url.match(/instagram\.com\/(?:[^/]+\/)?(?:reels?|p|tv)\/([A-Za-z0-9_-]+)/)?.[1];
@@ -35,7 +36,7 @@ const reelUrl = `https://www.instagram.com/reel/${code}/`;
   <p class="ig-note">Plays from Instagram when you tap it.</p>
 </div>
 <p class="ig-links small">
-  <a href={reelUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @{handle}</a>
+  <a href={reelUrl} rel="noopener" target="_blank"><Icon name="chat" size={16} /> Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @{handle}</a>
 </p>
 <script>
   document.querySelectorAll<HTMLElement>('.video[data-ig]').forEach((el) => {

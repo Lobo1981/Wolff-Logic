@@ -82,17 +82,17 @@ export const PILLARS = {
   'money-tax': {
     title: 'Money & Tax',
     blurb: 'Toeslagen, Box 3, zelfstandigenaftrek, the 30% ruling and minimum wage.',
-    icon: '€',
+    icon: 'money',
   },
   'buying-renting': {
     title: 'Buying & Renting',
     blurb: 'Kosten koper, overdrachtsbelasting, huurtoeslag and the Huurcommissie.',
-    icon: '⌂',
+    icon: 'home',
   },
   'family-pensions': {
     title: 'Family & Pensions',
     blurb: 'Kinderopvang, kinderbijslag, alimentatie and the AOW.',
-    icon: '♥',
+    icon: 'family',
   },
 } as const;
 export type PillarKey = keyof typeof PILLARS;

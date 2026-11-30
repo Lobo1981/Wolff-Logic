@@ -3,6 +3,7 @@ import Base from './Base.astro';
 import TldrBox from '../components/TldrBox.astro';
 import VideoEmbed from '../components/VideoEmbed.astro';
 import InstagramEmbed from '../components/InstagramEmbed.astro';
+import Icon from '../components/Icon.astro';
 import EtsyCta from '../components/EtsyCta.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
 import EmailSignup from '../components/EmailSignup.astro';
@@ -71,7 +72,7 @@ const jsonLd = [
     {showYouTube && <VideoEmbed id={d.youtubeId!} title={d.title} />}
     {showInstagram && <InstagramEmbed url={d.instagramUrl!} title={d.title} />}
     {showYouTube && d.instagramUrl && (
-      <p class="ig-links small"><a href={d.instagramUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @wolff.logic</a></p>
+      <p class="ig-links small"><a href={d.instagramUrl} rel="noopener" target="_blank"><Icon name="chat" size={16} /> Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @wolff.logic</a></p>
     )}
     {firstProduct && <EtsyCta product={firstProduct} />}
 

@@ -24,13 +24,17 @@ const liveCountries = COUNTRIES.filter((c) => c.live);
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#121316" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:image" content={`${SITE.url}/logo-512.png`} />
     <meta name="twitter:card" content="summary" />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     {ANALYTICS.cloudflareToken && (
@@ -40,7 +44,7 @@ const liveCountries = COUNTRIES.filter((c) => c.live);
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href="/"><img src="/favicon.svg" alt="" width="30" height="30" />{SITE.name}</a>
+        <a class="logo" href="/"><img src="/logo-96.png" alt="" width="40" height="40" />{SITE.name}</a>
         <nav class="nav" aria-label="Main">
           {liveCountries.map((c) => <a href={`/${c.code}/`}>{c.flag} {c.name}</a>)}
           <a href="/nl/tools/">Calculators</a>

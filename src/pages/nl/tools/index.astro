@@ -2,12 +2,13 @@
 import Base from '../../../layouts/Base.astro';
 import ArticleCard from '../../../components/ArticleCard.astro';
 import { PRODUCTS } from '../../../config/site';
+import Icon from '../../../components/Icon.astro';
 ---
 <Base title="Free Dutch Expat Calculators 2026" description="Free calculators for expats in the Netherlands: kosten koper, and more coming. Instant ballpark numbers, no sign-up." lang="en-NL">
   <div class="wrap">
     <nav class="breadcrumbs"><a href="/nl/">Netherlands</a> › Tools</nav>
     <section class="hero" style="padding-top:24px">
-      <h1>🧮 Free calculators</h1>
+      <h1 class="with-icon"><Icon name="calculator" size={40} />Free calculators</h1>
       <p>Quick ballpark numbers in your browser. Nothing you type is stored or sent anywhere.</p>
     </section>
     <div class="grid">
