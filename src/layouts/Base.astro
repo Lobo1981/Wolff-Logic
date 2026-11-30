@@ -65,6 +65,8 @@ const liveCountries = COUNTRIES.filter((c) => c.live);
           <a href="/disclaimer/">Disclaimer & affiliate disclosure</a><br />
           <a href="/privacy/">Privacy</a><br />
           <a href={SITE.instagram} rel="me">Instagram</a>
+          {SITE.youtube && <><br /><a href={SITE.youtube} rel="me">YouTube</a></>}
+          {SITE.etsyShop && <><br /><a href={SITE.etsyShop}>Etsy shop</a></>}
         </div>
       </div>
     </footer>

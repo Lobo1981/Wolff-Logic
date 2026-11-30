@@ -9,9 +9,9 @@ export const SITE = {
   url: 'https://wolfflogic.com',
   tagline: 'Plain-English expat rules, tax calculators & legal checklists',
   instagram: 'https://www.instagram.com/wolff.logic/',
-  youtube: '', // e.g. 'https://www.youtube.com/@wolfflogic'
-  etsyShop: '', // e.g. 'https://www.etsy.com/shop/WolffLogic'
-  contactEmail: '', // shown on /about/ — leave empty to hide
+  youtube: 'https://www.youtube.com/@WolffLogic',
+  etsyShop: 'https://www.etsy.com/shop/DeWolffDesigns',
+  contactEmail: 'contactwolfflogic@gmail.com', // shown on /about/ and /privacy/
 };
 
 // Cloudflare Web Analytics: paste the token from Cloudflare → Analytics → Web Analytics.
@@ -32,13 +32,13 @@ export const NEWSLETTER = {
 // Etsy products. Key → listing. Use the key in an article's `products:` frontmatter.
 export const PRODUCTS: Record<string, { title: string; url: string; price?: string; blurb: string }> = {
   'toeslagen-planner': {
-    title: '2026 Dutch Toeslagen Planner',
-    url: 'https://www.etsy.com/listing/4599282204',
+    title: 'Dutch Toeslagen Calculator 2026',
+    url: 'https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026',
     blurb: 'Spreadsheet that estimates zorgtoeslag, huurtoeslag and kinderopvangtoeslag for your household, with a repayment-risk check.',
   },
   'kosten-koper-calculator': {
-    title: '2026 Kosten Koper & Home-Buying Checklist',
-    url: 'https://www.etsy.com/listing/4600000805',
+    title: 'Kosten Koper Calculator Netherlands 2026',
+    url: 'https://www.etsy.com/listing/4600000805/kosten-koper-calculator-netherlands-true',
     blurb: 'Every buying cost line by line, multi-scenario comparison and the step-by-step checklist from bid to notary.',
   },
 };
