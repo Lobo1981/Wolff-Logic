@@ -9,6 +9,7 @@ tldr:
   - "Then it shrinks by <strong>6.398%</strong> of every euro above that."
   - "Gone at <strong>€78,426</strong>, exactly where the 49.5% rate starts."
 youtubeId: "eCKm6-TtJ1I"
+instagramUrl: "https://www.instagram.com/reel/Df1kNQazDgK/"
 products: ["tax-return-guide"]
 affiliates: []
 sources:

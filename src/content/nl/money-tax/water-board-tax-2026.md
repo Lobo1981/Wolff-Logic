@@ -8,6 +8,7 @@ tldr:
   - "Up <strong>€33</strong> on 2025 (€478), nearly 7%."
   - "Single person renting: about <strong>€213</strong> a year."
   - "Low income? You may qualify for a waiver (<strong>kwijtschelding</strong>)."
+instagramUrl: "https://www.instagram.com/reel/DfewuxOGdqk/"
 products: ["etsy-shop"]
 affiliates: []
 sources:

@@ -8,6 +8,7 @@ tldr:
   - "Paid: <strong>9 weeks</strong> at 70% of your daily wage (UWV), up to €216.94 a day."
   - "The paid weeks only count in your child's <strong>first year</strong>."
   - "Take the rest any time until your child turns <strong>8</strong>."
+instagramUrl: "https://www.instagram.com/reel/DfNObnigCG6/"
 products: ["etsy-shop"]
 affiliates: []
 sources:

@@ -8,6 +8,7 @@ tldr:
   - "In 2025 it was <strong>€635.19</strong>, so it shrank by €6.23."
   - "Energy tax 2026 (incl. VAT): <strong>€0.11085</strong> per kWh, <strong>€0.72680</strong> per m³ of gas."
   - "No application and no income test: it's a line on your energy bill."
+instagramUrl: "https://www.instagram.com/reel/Dfus6-Msfve/"
 products: ["etsy-shop"]
 affiliates: []
 sources:

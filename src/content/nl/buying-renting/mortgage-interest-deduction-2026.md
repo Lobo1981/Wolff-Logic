@@ -8,6 +8,7 @@ tldr:
   - "Top income tax rate: <strong>49.5%</strong>, but your deduction stops at 37.56%."
   - "First the <strong>eigenwoningforfait</strong> is added: 0.35% of your home's WOZ value."
   - "In 2013 the deduction was still up to <strong>52%</strong>; it has been cut every year since."
+instagramUrl: "https://www.instagram.com/reel/Dft13vaqUAe/"
 products: ["kosten-koper-calculator"]
 affiliates: ["mortgage-advice"]
 sources:

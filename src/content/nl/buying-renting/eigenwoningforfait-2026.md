@@ -8,6 +8,7 @@ tldr:
   - "For homes worth <strong>€75,000 to €1,350,000</strong>."
   - "Above €1,350,000: <strong>€4,725 + 2.35%</strong> of the value above that."
   - "Added to your income, then your mortgage interest is deducted from it."
+instagramUrl: "https://www.instagram.com/reel/DfW4lh-j2W-/"
 products: ["kosten-koper-calculator"]
 affiliates: ["mortgage-advice"]
 sources:

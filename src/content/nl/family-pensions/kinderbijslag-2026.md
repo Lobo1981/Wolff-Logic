@@ -8,6 +8,7 @@ tldr:
   - "6–11 years: <strong>€362.35</strong> per child, per quarter."
   - "12–17 years: <strong>€426.29</strong> per child, per quarter."
   - "Paid by the SVB after each quarter, with <strong>no income test</strong>."
+instagramUrl: "https://www.instagram.com/reel/DfMlDJclIgd/"
 products: ["toeslagen-planner"]
 affiliates: []
 sources:

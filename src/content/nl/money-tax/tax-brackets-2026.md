@@ -9,6 +9,7 @@ tldr:
   - "Top rate: <strong>49.5%</strong> on everything above €78,426."
   - "General tax credit at €78,426: <strong>€0</strong>, fully phased out."
 youtubeId: "tadt0UZQp8U"
+instagramUrl: "https://www.instagram.com/reel/DgDTHjSBeGp/"
 products: ["tax-return-guide"]
 affiliates: []
 sources:

@@ -8,6 +8,7 @@ tldr:
   - "Ruling started <strong>before 2024</strong>? You keep 30% until your term ends."
   - "Salary norm 2026: <strong>€48,013</strong> (under 30 with a master's: <strong>€36,497</strong>)."
   - "On a €70,000 salary the cut costs about <strong>€789 a year</strong>."
+instagramUrl: "https://www.instagram.com/reel/DeyeRZ7owxC/"
 products: ["thirty-ruling-guide"]
 affiliates: []
 sources:
