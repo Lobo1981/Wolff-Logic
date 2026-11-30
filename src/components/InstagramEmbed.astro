@@ -35,14 +35,13 @@ const reelUrl = `https://www.instagram.com/reel/${code}/`;
   <p class="ig-note">Plays from Instagram when you tap it.</p>
 </div>
 <p class="ig-links small">
-  <a href={reelUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a>
-  · <a href={SITE.instagram} rel="noopener" target="_blank">Follow @{handle}</a>
+  <a href={reelUrl} rel="noopener" target="_blank">💬 Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @{handle}</a>
 </p>
 <script>
   document.querySelectorAll<HTMLElement>('.video[data-ig]').forEach((el) => {
     el.querySelector('button')?.addEventListener('click', () => {
       const f = document.createElement('iframe');
-      f.src = `https://www.instagram.com/reel/${el.dataset.ig}/embed/`;
+      f.src = `https://www.instagram.com/p/${el.dataset.ig}/embed/`;
       f.title = 'Instagram Reel';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; clipboard-write';
       f.allowFullscreen = true;
