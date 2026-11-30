@@ -29,7 +29,7 @@ Pillars: `money-tax`, `buying-renting`, `family-pensions`. Tools are pages in `s
 ### Videos in articles
 - `instagramUrl:` → the Reel plays **on the page** after a tap. Nothing from Instagram/Meta loads before that tap,
   so there are no cookies and no consent banner, and the page stays fast. A "Join the discussion / Follow" line goes under it.
-- Cover image: `npm run cover -- "path\to\reel.mp4" https://www.instagram.com/reel/CODE/` saves `public/images/reels/CODE.jpg`,
+- Cover image: `npm run cover -- "path\to\reel.mp4" https://www.instagram.com/reel/CODE/` saves `public/images/reels/CODE.webp`,
   which is used automatically. No cover → branded Wolff Logic card.
 - `youtubeId:` (optional) → YouTube plays instead, because Google can show YouTube videos in search results; the Instagram link stays underneath.
   Add `mainVideo: instagram` to force the Reel anyway.

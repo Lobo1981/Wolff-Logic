@@ -1,0 +1,14 @@
+# Cloudflare Pages cache rules (https://developers.cloudflare.com/pages/configuration/headers/)
+# Build files have a content hash in the name, so they can be cached forever.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images, logo and icons: 30 days. Replacing one? Give it a new file name, or wait up to 30 days.
+/images/*
+  Cache-Control: public, max-age=2592000
+/logo-*
+  Cache-Control: public, max-age=2592000
+/favicon*
+  Cache-Control: public, max-age=2592000
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
