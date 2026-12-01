@@ -9,7 +9,7 @@ const RATES = {
   starterCap: 555000, // startersvrijstelling: market value must be ≤ this
   nhgLimit: 470000, // VERIFY at nhg.nl
   nhgFee: 0.004, // VERIFY: 0.4% of the loan
-  defaults: { notary: 1800, valuation: 800, advice: 3000, inspection: 450, interpreter: 250, bankGuaranteePct: 0.001 },
+  defaults: { notary: 1800, valuation: 800, advice: 3000, agent: 4000, inspection: 450, interpreter: 250, bankGuaranteePct: 0.001 },
 };
 ---
 <div class="calc" id="kk" data-rates={JSON.stringify(RATES)}>
@@ -48,13 +48,14 @@ const RATES = {
   <label class="check"><input type="checkbox" id="kk-interp" checked /> <span>I need a sworn interpreter at the notary (not fluent in Dutch)</span></label>
   <label class="check"><input type="checkbox" id="kk-insp" checked /> <span>Structural survey (bouwkundige keuring)</span></label>
   <label class="check"><input type="checkbox" id="kk-guar" /> <span>Bank guarantee instead of a 10% cash deposit</span></label>
+  <label class="check"><input type="checkbox" id="kk-agentuse" checked /> <span>I use a buying agent (aankoopmakelaar)<br /><span class="hint">Usually €3,000–€5,000 incl. VAT, or about 1% of the price. Change the amount under “Adjust fees”.</span></span></label>
 
   <details class="advanced">
-    <summary>Adjust fees (notary, valuation, adviser…)</summary>
+    <summary>Adjust fees (notary, valuation, adviser, buying agent…)</summary>
     <div class="field"><label for="kk-notary">Notary: deed of transfer + mortgage deed + land registry</label><input id="kk-notary" type="number" value={RATES.defaults.notary} /></div>
     <div class="field"><label for="kk-valuation">Valuation report (taxatie)</label><input id="kk-valuation" type="number" value={RATES.defaults.valuation} /></div>
-    <div class="field"><label for="kk-advice">Mortgage advice & arrangement</label><input id="kk-advice" type="number" value={RATES.defaults.advice} /></div>
-    <div class="field"><label for="kk-agent">Buyer's agent (aankoopmakelaar)</label><input id="kk-agent" type="number" value="0" /></div>
+    <div class="field"><label for="kk-advice">Mortgage advice & arrangement</label><input id="kk-advice" type="number" value={RATES.defaults.advice} /><span class="hint">Usually €2,500–€4,000.</span></div>
+    <div class="field"><label for="kk-agent">Buying agent fee (aankoopmakelaar), if used</label><input id="kk-agent" type="number" value={RATES.defaults.agent} /></div>
   </details>
 
   <div class="result" aria-live="polite">
@@ -105,7 +106,7 @@ const RATES = {
       ['Sworn interpreter at notary', on('kk-interp') ? R.defaults.interpreter : 0],
       ['Structural survey', on('kk-insp') ? R.defaults.inspection : 0],
       ['Bank guarantee', on('kk-guar') ? price * R.defaults.bankGuaranteePct : 0],
-      ["Buyer's agent", num('kk-agent')],
+      ['Buying agent (aankoopmakelaar)', on('kk-agentuse') ? num('kk-agent') : 0],
     ];
     const total = lines.reduce((s, [, v]) => s + v, 0);
     const shortfall = Math.max(0, price - mortgage);
@@ -118,7 +119,7 @@ const RATES = {
     $('kk-summary').innerHTML = price
       ? `That's <strong>${(total / price * 100).toFixed(1)}%</strong> of the price. Cash you need from savings: <strong>${eur(total + shortfall)}</strong>${shortfall ? ` (buying costs + ${eur(shortfall)} not covered by the mortgage)` : ''}.`
       : '';
-    notes.push('Financing costs (advice, valuation, NHG, mortgage deed) are usually tax-deductible in the year you buy; transfer tax is not.');
+    notes.push('Financing costs (advice, valuation, NHG, mortgage deed) are usually tax-deductible in the year you buy; transfer tax and the buying agent are not.');
     $('kk-notes').innerHTML = notes.map((n) => `• ${n}`).join('<br>');
   }
 

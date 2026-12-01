@@ -1,13 +1,13 @@
 ---
 title: "Kosten Koper 2026: What Buying a Dutch Home Really Costs (with Examples)"
-description: "Kosten koper explained for expats: 0%, 2% or 8% transfer tax in 2026, notary, valuation, NHG and adviser fees, and how much cash you need on top of the price."
+description: "Kosten koper explained for expats: 0%, 2% or 8% transfer tax in 2026, notary, valuation, NHG, adviser and buying agent fees, and the cash you need on top."
 published: 2026-11-30
 taxYear: 2026
 tldr:
   - "<strong>k.k.</strong> = the buyer pays the buying costs. Typically <strong>2–6%</strong> of the price, and the bank won't lend it."
   - "Transfer tax is <strong>0%</strong> if you're 18–34, buying your first home to live in, worth ≤ <strong>€555,000</strong>."
   - "Otherwise <strong>2%</strong> if you live in it, <strong>8%</strong> if you rent it out (down from 10.4% in 2025)."
-  - "Budget roughly <strong>€6,000–€8,000</strong> in fixed fees on top: notary, valuation, mortgage adviser, NHG."
+  - "Budget roughly <strong>€6,000–€8,000</strong> in fixed fees on top (notary, valuation, mortgage adviser, NHG), plus <strong>€3,000–€5,000</strong> if you use a buying agent."
 # youtubeId: "PASTE_SHORTS_ID"
 # instagramUrl: "https://www.instagram.com/reel/XXXX/"
 products: ["kosten-koper-calculator"]
@@ -54,7 +54,7 @@ The notary prepares two deeds: the **leveringsakte** (transfer deed) and the **h
 
 Your bank requires an independent, validated valuation. It also sets your maximum mortgage: if the valuation comes in below your offer, you cover the gap in cash.
 
-## 4. Mortgage adviser: about €2,500–€3,500
+## 4. Mortgage adviser: about €2,500–€4,000
 
 Advice plus arranging the mortgage. Expats with a 30%-ruling income, a temporary contract or a foreign partner's income should use an adviser who handles these regularly.
 
@@ -62,11 +62,16 @@ Advice plus arranging the mortgage. Expats with a 30%-ruling income, a temporary
 
 The **Nationale Hypotheek Garantie** protects you if you can't pay because of job loss, divorce or death of a partner, and gets you a slightly lower interest rate. In 2026 it's available on homes up to roughly €470,000 and costs a one-off **0.4% of your mortgage**. *Check the current limit at nhg.nl before you plan around it.*
 
-## 6. Optional but smart
+## 6. Buying agent (aankoopmakelaar): about €3,000–€5,000
+
+The makelaar in the listing works for the **seller**. A buying agent (*aankoopmakelaar*) works for **you**: they check the home and the price, advise on your bid, negotiate, and spot problems in the contract. Expect a fixed fee of roughly **€3,000–€5,000** including VAT, or about **1% of the price**.
+
+It's optional, but many expats use one, especially in tight markets like Amsterdam, Utrecht and The Hague, where homes often sell above the asking price. The fee is **not tax-deductible**.
+
+## 7. Optional but smart
 
 - **Structural survey (bouwkundige keuring):** €350–€600. Recommended for older homes.
 - **Bank guarantee:** you must pay a 10% deposit within a few days of signing. Without the cash, a bank guarantee costs about 1% of that deposit.
-- **Buyer's agent (aankoopmakelaar):** €2,500–€5,000+. Optional, but common in tight markets like Amsterdam and Utrecht.
 
 ## Worked examples: a €425,000 apartment
 
@@ -79,6 +84,8 @@ The **Nationale Hypotheek Garantie** protects you if you can't pay because of jo
 | NHG (0.4% × €425,000) | €1,700 | €1,700 | n/a |
 | Structural survey | €450 | €450 | €450 |
 | **Total** | **€8,000 (1.9%)** | **€16,500 (3.9%)** | **€40,300 (9.5%)** |
+| Buying agent (optional) | €4,000 | €4,000 | €4,000 |
+| **Total with a buying agent** | **€12,000 (2.8%)** | **€20,500 (4.8%)** | **€44,300 (10.4%)** |
 
 *Fees other than transfer tax and NHG are typical estimates. Your quotes will differ.*
 
