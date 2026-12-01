@@ -65,7 +65,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
     blurb: 'Yearly cost of ING, ABN AMRO, Rabobank, SNS/ASN, bunq and Revolut/Wise, plus a feature scorecard where you set the weights.' },
   'kosten-koper-calculator': { group: 'housing', title: 'Kosten Koper Calculator Netherlands 2026',
     url: 'https://www.etsy.com/listing/4600000805/kosten-koper-calculator-netherlands-true',
-    blurb: 'Full 2026 kosten koper maths: transfer tax by buyer profile (2% / 0% starters / 8% investors), NHG, notary, valuation and advice, and the cash you need yourself.' },
+    blurb: 'Full 2026 kosten koper maths: transfer tax by buyer profile (2% / 0% starters / 8% investors), NHG, notary, valuation, advice and buying agent, and the cash you need yourself.' },
   'renting-guide': { group: 'housing', title: 'Renting in the Netherlands Guide',
     url: 'https://www.etsy.com/listing/4595949392/renting-in-the-netherlands-guide-dutch',
     blurb: 'Viewings, contracts and tenant rights in plain English: 35-check viewing list, 12 contract red flags, deposits and where to get free help.' },
