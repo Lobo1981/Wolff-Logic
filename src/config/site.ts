@@ -56,7 +56,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
     blurb: 'What zelfstandigenaftrek, startersaftrek and the MKB-winstvrijstelling are actually worth for your profit and hours, with the 1,225-hour rule.' },
   'toeslagen-planner': { group: 'money', title: 'Dutch Toeslagen Calculator 2026',
     url: 'https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026',
-    blurb: 'Checks the 2026 allowances (zorgtoeslag, huurtoeslag, kindgebonden budget and more) against your situation, with an instant eligibility verdict per allowance.' },
+    blurb: 'Checks all four 2026 allowances (zorgtoeslag, huurtoeslag, kindgebonden budget and kinderopvangtoeslag) against your situation, with an instant eligibility verdict and rough monthly estimates.' },
   'toeslagen-guide': { group: 'money', title: 'Dutch Allowances Guide (Toeslagen Explained)',
     url: 'https://www.etsy.com/listing/4595786677/dutch-allowances-guide-toeslagen',
     blurb: 'Healthcare, rent and child allowances many expats never claim, explained step by step. In English, Spanish and Dutch.' },
