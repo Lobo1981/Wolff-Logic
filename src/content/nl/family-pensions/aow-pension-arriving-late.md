@@ -9,7 +9,7 @@ tldr:
   - "Full single AOW: <strong>€1,662.16</strong> gross a month (from 1 July 2026)."
   - "AOW age in 2026: <strong>67</strong>."
 instagramUrl: "https://www.instagram.com/p/DfO8VkZDsBP/"
-products: ["etsy-shop"]
+products: ["pension-gap-calculator"]
 affiliates: []
 sources:
   - label: "SVB: Building up an AOW pension"
