@@ -9,7 +9,7 @@ tldr:
   - "Energy tax 2026 (incl. VAT): <strong>€0.11085</strong> per kWh, <strong>€0.72680</strong> per m³ of gas."
   - "No application and no income test: it's a line on your energy bill."
 instagramUrl: "https://www.instagram.com/reel/Dfus6-Msfve/"
-products: ["etsy-shop"]
+products: ["cost-of-living-calculator"]
 affiliates: []
 sources:
   - label: "Milieu Centraal: your energy bill explained"

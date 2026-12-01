@@ -9,7 +9,7 @@ tldr:
   - "Single person renting: about <strong>€213</strong> a year."
   - "Low income? You may qualify for a waiver (<strong>kwijtschelding</strong>)."
 instagramUrl: "https://www.instagram.com/reel/DfewuxOGdqk/"
-products: ["etsy-shop"]
+products: ["cost-of-living-calculator"]
 affiliates: []
 sources:
   - label: "ANP / Unie van Waterschappen: water board taxes 2026"

@@ -9,7 +9,7 @@ tldr:
   - "12–17 years: <strong>€426.29</strong> per child, per quarter."
   - "Paid by the SVB after each quarter, with <strong>no income test</strong>."
 instagramUrl: "https://www.instagram.com/reel/DfMlDJclIgd/"
-products: ["toeslagen-planner"]
+products: ["toeslagen-planner", "childcare-cost-calculator"]
 affiliates: []
 sources:
   - label: "SVB: Child benefit amounts"

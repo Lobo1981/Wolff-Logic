@@ -8,7 +8,7 @@ tldr:
   - "Mandatory eigen risico 2027: <strong>€400</strong> (2026: €385)."
   - "Average premium 2027: about <strong>€169 a month</strong>; the cheapest and dearest basic policies differ by about €649 a year."
   - "Children under 18: <strong>free</strong>, and no eigen risico."
-products: ["toeslagen-planner"]
+products: ["eigen-risico-optimizer", "healthcare-guide", "toeslagen-planner"]
 affiliates: ["health-insurance"]
 sources:
   - label: "Rijksoverheid: Switching health insurer (overstappen zorgverzekeraar)"
@@ -56,6 +56,8 @@ It **doesn't apply** to GP visits, care for children under 18, maternity care an
 
 You can raise it voluntarily by up to €500 (to €900 in total) in exchange for a lower premium. That only pays off if you're sure you'll hardly need care.
 
+> **Which level suits you?** The [Eigen Risico Optimizer](https://www.etsy.com/listing/4600025262/eigen-risico-optimizer-dutch-health) prices every voluntary level against your expected care costs.
+
 ## 4. Worked example: one hospital visit
 
 A single adult has a specialist appointment and tests in 2027, costing €1,200:
@@ -76,7 +78,7 @@ On a lower income you can get **zorgtoeslag** (healthcare allowance) from the Di
 - **Couples:** up to about **€268 a month**, below roughly €54,000 combined.
 - **Assets** (savings and investments) must stay below **€119,122** for a single person on 1 January 2027, a lot lower than before.
 
-> **Estimate your toeslagen:** the [Dutch Toeslagen Calculator 2026](https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026) works out zorgtoeslag, huurtoeslag and kinderopvangtoeslag for your household.
+> **Estimate your toeslagen:** the [Dutch Toeslagen Calculator 2026](https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026) checks zorgtoeslag, huurtoeslag and the other allowances against your situation in one go.
 
 ## 6. How to switch (and the deadlines)
 

@@ -10,7 +10,7 @@ tldr:
   - "Gone at <strong>€78,426</strong>, exactly where the 49.5% rate starts."
 youtubeId: "eCKm6-TtJ1I"
 instagramUrl: "https://www.instagram.com/reel/Df1kNQazDgK/"
-products: ["tax-return-guide"]
+products: ["salary-negotiation-calculator", "tax-return-guide"]
 affiliates: []
 sources:
   - label: "Belastingdienst: Heffingskortingen 2026 (algemene heffingskorting table)"

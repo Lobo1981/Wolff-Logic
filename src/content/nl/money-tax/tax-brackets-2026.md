@@ -10,7 +10,7 @@ tldr:
   - "General tax credit at €78,426: <strong>€0</strong>, fully phased out."
 youtubeId: "tadt0UZQp8U"
 instagramUrl: "https://www.instagram.com/reel/DgDTHjSBeGp/"
-products: ["tax-return-guide"]
+products: ["salary-negotiation-calculator", "tax-return-guide"]
 affiliates: []
 sources:
   - label: "Belastingdienst: Heffingskortingen 2026"
