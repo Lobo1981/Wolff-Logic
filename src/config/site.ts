@@ -188,5 +188,10 @@ export const PILLARS = {
     blurb: 'Kinderopvang, kinderbijslag, alimentatie and the AOW.',
     icon: 'family',
   },
+  'moving-settling': {
+    title: 'Moving & Settling In',
+    blurb: 'BSN, DigiD, bank, health insurance, SIM and internet: what to arrange first and the deadlines that come with it.',
+    icon: 'compass',
+  },
 } as const;
 export type PillarKey = keyof typeof PILLARS;

@@ -73,11 +73,11 @@ With the voluntary maximum, that one visit costs you €500 more. The premium di
 
 ## 5. Zorgtoeslag: help with the premium
 
-On a lower income you can get **zorgtoeslag** (healthcare allowance) from the Dienst Toeslagen. The final 2027 amounts are published by the Dienst Toeslagen. The estimates are:
+On a lower income you can get **zorgtoeslag** (healthcare allowance) from the Dienst Toeslagen. The 2027 amounts are now final:
 
-- **Single:** up to about **€140 a month**, if your income is below roughly €43,000.
-- **Couples:** up to about **€268 a month**, below roughly €54,000 combined.
-- **Assets** (savings and investments) must stay below **€119,122** for a single person on 1 January 2027, a lot lower than before.
+- **Single:** up to **€140 a month** (€1,689 a year), with an income up to **€43,017**.
+- **With a partner:** up to **€270 a month** (€3,241 a year), with a combined income up to **€54,290**.
+- **Assets** (savings and investments) on 1 January 2027 must stay below **€119,122** single or **€158,748** together, a lot lower than before.
 
 > **Estimate your toeslagen:** the [Dutch Toeslagen Calculator 2026](https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026) checks all four allowances (zorgtoeslag, huurtoeslag, kindgebonden budget and kinderopvangtoeslag) against your situation in one go.
 

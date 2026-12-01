@@ -69,7 +69,7 @@ h3 { font-size: 1.15rem; margin-top: 1.6em; }
 .guides-head { max-width: var(--wide); margin: 0 auto; padding: 16px 16px 0; display: flex; justify-content: space-between; align-items: center; }
 .guides-all { font-weight: 600; text-decoration: none; padding: 4px 0; }
 .guides-close { display: none; background: none; border: 0; color: var(--ink); padding: 8px; margin: -8px; cursor: pointer; border-radius: 8px; }
-.guides-grid { max-width: var(--wide); margin: 0 auto; padding: 8px 16px 24px; display: grid; gap: 8px 32px; grid-template-columns: repeat(4, 1fr); }
+.guides-grid { max-width: var(--wide); margin: 0 auto; padding: 8px 16px 24px; display: grid; gap: 8px 28px; grid-template-columns: repeat(5, 1fr); }
 .guides-cat { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--gold-soft); text-decoration: none; padding: 10px 0 6px; }
 .guides-col ul { list-style: none; margin: 0; padding: 0; }
 .guides-col li a { display: block; padding: 6px 0; color: var(--ink); text-decoration: none; font-size: 0.95rem; line-height: 1.35; }
