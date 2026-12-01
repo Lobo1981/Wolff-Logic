@@ -75,7 +75,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
   'rent-reduction-kit': { group: 'housing', title: 'Rent Reduction Dispute Kit (Huurcommissie)',
     url: 'https://www.etsy.com/listing/4629319573/rent-reduction-dispute-kit-netherlands',
     blurb: '186 WWS points or fewer? Your rent has a legal maximum. Dutch letter templates, step-by-step guide, checklist and worksheet for the Huurcommissie.' },
-  'eigen-risico-optimizer': { group: 'health', title: 'Eigen Risico Optimizer',
+  'eigen-risico-optimizer': { group: 'health', title: 'Eigen Risico Optimizer 2027',
     url: 'https://www.etsy.com/listing/4600025262/eigen-risico-optimizer-dutch-health',
     blurb: 'Prices every voluntary eigen risico level against your expected care costs, so you see whether the premium discount is worth the risk.' },
   'healthcare-guide': { group: 'health', title: 'Dutch Healthcare Guide (Zorgverzekering Explained)',
