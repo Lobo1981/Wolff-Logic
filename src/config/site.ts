@@ -51,6 +51,21 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
     url: 'https://www.etsy.com/listing/4595971220/30-percent-ruling-guide-netherlands',
     blurb: 'The 30% (27% from 2027) ruling explained: who qualifies, the salary norms, the transitional rules and how to apply.',
   },
+  'maternity-leave-planner': {
+    title: 'Maternity & Parental Leave Planner Netherlands',
+    url: 'https://www.etsy.com/listing/4629323358/maternity-parental-leave-planner',
+    blurb: 'Week-by-week timeline planner plus pay guide: 16 weeks maternity at 100%, partner leave, and 26 weeks parental leave per parent.',
+  },
+  'parents-gift-tax-kit': {
+    title: 'Parents Gift Tax Kit Netherlands',
+    url: 'https://www.etsy.com/listing/4629321064/parents-gift-tax-kit-netherlands',
+    blurb: 'Schenken in plain English: the €6,908 yearly exemption, the one-off €33,129 gift, and a calculator for the tax on any gift.',
+  },
+  'pension-gap-calculator': {
+    title: 'Pension Gap Calculator Netherlands — AOW & Employer Pension Planner',
+    url: 'https://www.etsy.com/listing/4600776417/pension-gap-calculator-netherlands-aow',
+    blurb: 'Sizes your pension gap in euros: AOW accrual at 2% a year, the capital you need at retirement, and the monthly saving that closes it.',
+  },
   'etsy-shop': {
     title: 'Dutch expat planners & checklists',
     url: 'https://www.etsy.com/shop/DeWolffDesigns',
