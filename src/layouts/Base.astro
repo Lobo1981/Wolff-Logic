@@ -28,6 +28,8 @@ const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${
     <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#121316" />
+    {/* Site ownership verification (home page only) */}
+    {Astro.url.pathname === '/' && <meta name="c642afc1fda7ac8" content="4de55deba25533af89d00921532dfcbd" />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
