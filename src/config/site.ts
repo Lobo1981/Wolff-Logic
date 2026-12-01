@@ -77,7 +77,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
     blurb: '186 WWS points or fewer? Your rent has a legal maximum. Dutch letter templates, step-by-step guide, checklist and worksheet for the Huurcommissie.' },
   'eigen-risico-optimizer': { group: 'health', title: 'Eigen Risico Optimizer 2027',
     url: 'https://www.etsy.com/listing/4600025262/eigen-risico-optimizer-dutch-health',
-    blurb: 'Prices every voluntary eigen risico level against your expected care costs, so you see whether the premium discount is worth the risk.' },
+    blurb: 'Prices every 2027 eigen risico level (€400–€900) against your expected care costs, so you see whether the premium discount is worth the risk.' },
   'healthcare-guide': { group: 'health', title: 'Dutch Healthcare Guide (Zorgverzekering Explained)',
     url: 'https://www.etsy.com/listing/4595947943/dutch-healthcare-guide-zorgverzekering',
     blurb: 'The Dutch health insurance system from zero: what eigen risico really means, how to choose a provider, and how to sign up step by step. 3 PDFs.' },
