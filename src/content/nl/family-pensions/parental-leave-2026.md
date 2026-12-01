@@ -9,7 +9,7 @@ tldr:
   - "The paid weeks only count in your child's <strong>first year</strong>."
   - "Take the rest any time until your child turns <strong>8</strong>."
 instagramUrl: "https://www.instagram.com/reel/DfNObnigCG6/"
-products: ["etsy-shop"]
+products: ["maternity-leave-planner"]
 affiliates: []
 sources:
   - label: "Rijksoverheid: When do I get paid parental leave?"
