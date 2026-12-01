@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import { SITE, ANALYTICS, COUNTRIES } from '../config/site';
+import { SITE, ANALYTICS } from '../config/site';
+import GuidesMenu from '../components/GuidesMenu.astro';
 
 interface Props {
   title: string;
@@ -13,7 +14,6 @@ interface Props {
 const { title, description, lang = 'en', ogType = 'website', jsonLd, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
-const liveCountries = COUNTRIES.filter((c) => c.live);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -45,11 +45,7 @@ const liveCountries = COUNTRIES.filter((c) => c.live);
     <header class="site-header">
       <div class="wrap">
         <a class="logo" href="/"><img src="/logo-80.webp" alt="" width="40" height="40" />{SITE.name}</a>
-        <nav class="nav" aria-label="Main">
-          {liveCountries.map((c) => <a href={`/${c.code}/`}>{c.flag} {c.name}</a>)}
-          <a href="/nl/tools/">Calculators</a>
-          <a href="/about/">About</a>
-        </nav>
+        <GuidesMenu />
       </div>
     </header>
     <main><slot /></main>

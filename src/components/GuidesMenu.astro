@@ -1,0 +1,91 @@
+---
+// Top navigation: "Netherlands guides" opens a panel with the categories and their articles.
+// Desktop: drops down under the header. Phone: slides in from the right.
+// New articles appear here automatically.
+import Icon from './Icon.astro';
+import { PILLARS, type PillarKey } from '../config/site';
+import { getNlArticles, splitId, articleUrl } from '../lib/articles';
+
+const all = await getNlArticles();
+const current = Astro.url.pathname;
+// Short menu label: the part of the title before the colon ("IACK 2026: The Working-Parents…" → "IACK 2026").
+const label = (t: string) => t.split(':')[0].trim();
+const groups = (Object.keys(PILLARS) as PillarKey[]).map((key) => ({
+  key,
+  ...PILLARS[key],
+  items: all
+    .filter((a) => splitId(a.id).pillar === key)
+    .map((a) => ({ href: articleUrl(a), text: label(a.data.title) }))
+    .sort((a, b) => a.text.localeCompare(b.text)),
+}));
+---
+<nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="guides-menu">
+    <span class="nav-toggle-long">Netherlands guides</span><span class="nav-toggle-short">Guides</span>
+    <svg class="nav-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    <svg class="nav-burger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+  </button>
+  <a class="nav-wide" href="/nl/tools/">Calculators</a>
+  <a class="nav-wide" href="/about/">About</a>
+</nav>
+
+<div class="menu-backdrop" hidden></div>
+<div id="guides-menu" class="guides-menu" hidden>
+  <div class="guides-head">
+    <a href="/nl/" class="guides-all">All Netherlands guides →</a>
+    <button type="button" class="guides-close" aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+    </button>
+  </div>
+  <div class="guides-grid">
+    {groups.map((g) => (
+      <section class="guides-col">
+        <a class="guides-cat" href={`/nl/${g.key}/`}><Icon name={g.icon} size={22} />{g.title}</a>
+        <ul>
+          {g.items.map((i) => (
+            <li><a href={i.href} aria-current={current === i.href ? 'page' : undefined}>{i.text}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="guides-col">
+      <a class="guides-cat" href="/nl/tools/"><Icon name="calculator" size={22} />Free calculators</a>
+      <ul>
+        <li><a href="/nl/tools/kosten-koper-calculator/">Kosten Koper Calculator 2026</a></li>
+      </ul>
+      <ul class="guides-extra">
+        <li><a href="/about/">About Wolff Logic</a></li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
+  const menu = document.getElementById('guides-menu');
+  const backdrop = document.querySelector<HTMLElement>('.menu-backdrop');
+  const closeBtn = document.querySelector<HTMLButtonElement>('.guides-close');
+  if (btn && menu && backdrop) {
+    const open = () => {
+      menu.hidden = false;
+      backdrop.hidden = false;
+      requestAnimationFrame(() => { menu.classList.add('open'); backdrop.classList.add('open'); });
+      btn.setAttribute('aria-expanded', 'true');
+      document.documentElement.classList.add('menu-open');
+      menu.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+    };
+    const close = (returnFocus = true) => {
+      menu.classList.remove('open');
+      backdrop.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      document.documentElement.classList.remove('menu-open');
+      setTimeout(() => { if (!menu.classList.contains('open')) { menu.hidden = true; backdrop.hidden = true; } }, 250);
+      if (returnFocus) btn.focus();
+    };
+    btn.addEventListener('click', () => (btn.getAttribute('aria-expanded') === 'true' ? close() : open()));
+    closeBtn?.addEventListener('click', () => close());
+    backdrop.addEventListener('click', () => close(false));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') close(); });
+    menu.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) close(false); });
+  }
+</script>
