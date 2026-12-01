@@ -1,10 +1,10 @@
 :root {
-  /* Wolff Logic brand: deep charcoal + metallic gold + brushed silver (matches the wolf logo, Instagram and Etsy) */
-  --bg: #121316;
-  --surface: #1a1c20;
+  /* Wolff Logic brand: black + metallic gold + brushed silver (matches the wolf logo, Instagram and Etsy) */
+  --bg: #000000;
+  --surface: #141414;
   --ink: #ece9e2;
   --muted: #a7a399;
-  --line: #2c2e34;
+  --line: #2a2a2a;
   --gold: #d4af37;
   --gold-hi: #e8c66a;
   --gold-soft: #f3d37a;
