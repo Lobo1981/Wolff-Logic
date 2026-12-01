@@ -48,7 +48,9 @@ What differs between insurers is the **policy type**:
 
 ## 3. The eigen risico: what you pay yourself first
 
-The **eigen risico** (mandatory deductible) is the amount you pay yourself each year before the insurance pays. In 2027 it rises to **€400** (2026: €385).
+The **eigen risico** (mandatory deductible) is the amount you pay yourself each year before the insurance pays. In 2027 it rises with inflation to **€400** (2026: €385), the first increase in years.
+
+> **Read that it would drop to €165 in 2027?** That was a 2024 plan from the previous cabinet, and it never became law. The current cabinet plans a bigger increase from **2028** instead, but that isn't law yet either.
 
 It **doesn't apply** to GP visits, care for children under 18, maternity care and district nursing. It does apply to hospital care, medicine and lab tests, among others.
 
