@@ -8,6 +8,7 @@ tldr:
   - "Mandatory eigen risico 2027: <strong>€400</strong> (2026: €385)."
   - "Average premium 2027: about <strong>€169 a month</strong>; the cheapest and dearest basic policies differ by about €649 a year."
   - "Children under 18: <strong>free</strong>, and no eigen risico."
+instagramUrl: "https://www.instagram.com/reel/DgaDI2iBBj_/"
 products: ["eigen-risico-optimizer", "healthcare-guide", "toeslagen-planner"]
 affiliates: ["health-insurance"]
 sources:
