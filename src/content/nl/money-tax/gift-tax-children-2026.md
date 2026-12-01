@@ -9,7 +9,7 @@ tldr:
   - "One-off for a child aged 18–40: <strong>€33,129</strong>, or <strong>€69,009</strong> for an expensive study."
   - "Above the limit, the child pays <strong>10%</strong> gift tax (up to €158,669)."
 instagramUrl: "https://www.instagram.com/reel/DfXiA3bgWSL/"
-products: ["etsy-shop"]
+products: ["parents-gift-tax-kit"]
 affiliates: []
 sources:
   - label: "Belastingdienst: How much can you give tax-free?"
