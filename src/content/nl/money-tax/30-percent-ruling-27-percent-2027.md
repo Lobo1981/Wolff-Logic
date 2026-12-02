@@ -52,4 +52,4 @@ That's about **€66 a month**. If your taxable salary is above €78,426 (the 4
 2. **Applying now?** Check the 2027 salary norm before you negotiate your salary.
 3. **The ruling isn't automatic.** You and your employer apply for it together with the Belastingdienst, within 4 months of your start date to get it from day one.
 
-> **Want it all in one place?** The [30% Ruling Guide Netherlands](https://www.etsy.com/listing/4595971220/30-percent-ruling-guide-netherlands) explains the rules, the salary norms and the application in plain English.
+> **Want it all in one place?** The [27% Ruling Guide Netherlands](https://www.etsy.com/listing/4595971220/30-percent-ruling-guide-netherlands) explains the rules, the salary norms and the application in plain English.

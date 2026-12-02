@@ -42,7 +42,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
   'salary-negotiation-calculator': { group: 'money', title: 'Dutch Salary Negotiation Calculator',
     url: 'https://www.etsy.com/listing/4600001175/dutch-salary-negotiation-calculator-net',
     blurb: 'Enter the quoted gross and see your real net monthly pay: 2026 brackets, 30% ruling toggle, both tax credits, and a 3-offer comparison.' },
-  'thirty-ruling-guide': { group: 'money', title: '30% Ruling Guide Netherlands',
+  'thirty-ruling-guide': { group: 'money', title: '27% Ruling Guide Netherlands',
     url: 'https://www.etsy.com/listing/4595971220/30-percent-ruling-guide-netherlands',
     blurb: 'How the 30% ruling works, whether you plausibly qualify, and how the application runs. 3 PDFs.' },
   'thirty-ruling-end-of-term': { group: 'money', title: '30% Ruling End-of-Term Planner',
