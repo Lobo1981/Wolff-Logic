@@ -5,7 +5,7 @@ import EmailSignup from '../components/EmailSignup.astro';
 import { SITE } from '../config/site';
 import { getNlArticles, articleUrl } from '../lib/articles';
 const latest = (await getNlArticles()).slice(0, 6);
-const jsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, sameAs: [SITE.instagram, SITE.youtube].filter(Boolean) };
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, sameAs: [SITE.instagram, SITE.youtube, SITE.facebook].filter(Boolean) };
 ---
 <Base title={SITE.name} description="Plain-English guides for expats in the Netherlands: taxes, allowances, housing and pensions, with 2026 numbers and free calculators." jsonLd={jsonLd}>
   <div class="wrap">

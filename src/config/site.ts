@@ -10,6 +10,7 @@ export const SITE = {
   tagline: 'Plain-English expat rules, tax calculators & legal checklists',
   instagram: 'https://www.instagram.com/wolff.logic/',
   youtube: 'https://www.youtube.com/@WolffLogic',
+  facebook: 'https://www.facebook.com/WolffLogic',
   etsyShop: 'https://www.etsy.com/shop/DeWolffDesigns',
   contactEmail: 'contactwolfflogic@gmail.com', // shown on /about/ and /privacy/
 };
@@ -21,7 +22,7 @@ export const AUTHOR = {
   role: 'Founder of Wolff Logic, expat living in the Netherlands',
   bio: 'Turns Dutch government rules into plain English with real numbers, for the @wolff.logic community on Instagram.',
   image: '', // optional, e.g. '/author.jpg' in /public
-  sameAs: [SITE.instagram, SITE.youtube], // add LinkedIn here if you want
+  sameAs: [SITE.instagram, SITE.youtube, SITE.facebook], // add LinkedIn here if you want
 };
 
 // Cloudflare Web Analytics: paste the token from Cloudflare → Analytics → Web Analytics.
