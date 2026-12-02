@@ -14,6 +14,16 @@ export const SITE = {
   contactEmail: 'contactwolfflogic@gmail.com', // shown on /about/ and /privacy/
 };
 
+// The person behind the articles: byline on every guide, /about/ and Person schema.
+// Leave `name` empty and the byline/schema fall back to "Wolff Logic" (Organization).
+export const AUTHOR = {
+  name: '', // kept empty on purpose (decision 2026-12-02): bylines stay "Wolff Logic"
+  role: 'Founder of Wolff Logic, expat living in the Netherlands',
+  bio: 'Turns Dutch government rules into plain English with real numbers, for the @wolff.logic community on Instagram.',
+  image: '', // optional, e.g. '/author.jpg' in /public
+  sameAs: [SITE.instagram, SITE.youtube], // add LinkedIn here if you want
+};
+
 // Cloudflare Web Analytics: paste the token from Cloudflare → Analytics → Web Analytics.
 // Cookie-free, so no consent banner is needed for it.
 export const ANALYTICS = {

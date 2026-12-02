@@ -8,10 +8,14 @@ import EtsyCta from '../components/EtsyCta.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
 import EmailSignup from '../components/EmailSignup.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import { SITE, PILLARS } from '../config/site';
+import FaqBlock from '../components/FaqBlock.astro';
+import Toc from '../components/Toc.astro';
+import { SITE, PILLARS, AUTHOR } from '../config/site';
 import { splitId, articleUrl, type NlArticle } from '../lib/articles';
 
-const { entry, related } = Astro.props as { entry: NlArticle; related: NlArticle[] };
+const { entry, related, headings = [] } = Astro.props as {
+  entry: NlArticle; related: NlArticle[]; headings?: { depth: number; slug: string; text: string }[];
+};
 const d = entry.data;
 const { pillar } = splitId(entry.id);
 const pillarInfo = PILLARS[pillar];
@@ -24,6 +28,22 @@ const main = d.mainVideo ?? (d.youtubeId ? 'youtube' : d.instagramUrl ? 'instagr
 const showYouTube = main === 'youtube' && !!d.youtubeId;
 const showInstagram = main === 'instagram' && !!d.instagramUrl;
 
+// Table of contents: the ## headings, plus FAQ and sources. Shown when there are 4+ sections (or `toc: true`).
+const sections = headings.filter((h) => h.depth === 2);
+const tocItems = [
+  ...sections.map(({ slug, text }) => ({ slug, text: text.replace(/^\d+\.\s*/, '') })), // the list numbers itself
+  ...(d.faq.length ? [{ slug: 'faq', text: 'Frequently asked questions' }] : []),
+  ...(d.sources.length ? [{ slug: 'sources', text: 'Official sources' }] : []),
+];
+const showToc = d.toc ?? sections.length >= 4;
+
+// Byline: a real person when AUTHOR.name is filled in, else the site.
+const plainText = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const authorLd = AUTHOR.name
+  ? { '@type': 'Person', name: AUTHOR.name, url: `${SITE.url}/about/`, jobTitle: AUTHOR.role,
+      ...(AUTHOR.image && { image: new URL(AUTHOR.image, SITE.url).href }), sameAs: AUTHOR.sameAs }
+  : { '@type': 'Organization', name: SITE.name, url: SITE.url };
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -33,7 +53,7 @@ const jsonLd = [
     datePublished: d.published.toISOString(),
     dateModified: lastUpdated.toISOString(),
     mainEntityOfPage: url,
-    author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    author: authorLd,
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     ...(showYouTube && {
       video: {
@@ -55,6 +75,17 @@ const jsonLd = [
       { '@type': 'ListItem', position: 3, name: d.title, item: url },
     ],
   },
+  ...(d.faq.length
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: d.faq.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: plainText(f.a) },
+        })),
+      }]
+    : []),
 ];
 ---
 <Base title={d.title} description={d.description} lang="en-NL" ogType="article" jsonLd={jsonLd} noindex={d.draft}>
@@ -63,8 +94,9 @@ const jsonLd = [
       <a href="/nl/">Netherlands</a> › <a href={`/nl/${pillar}/`}>{pillarInfo.title}</a>
     </nav>
     <h1>{d.title}</h1>
-    <p class="muted small">
-      Updated <time datetime={lastUpdated.toISOString()}>{fmt(lastUpdated)}</time> · Figures for tax year {d.taxYear}
+    <p class="muted small byline">
+      By <a href="/about/">{AUTHOR.name || SITE.name}</a> ·
+      Checked <time datetime={lastUpdated.toISOString()}>{fmt(lastUpdated)}</time> against official sources · Figures for tax year {d.taxYear}
       {d.draft && <strong> · DRAFT (not published)</strong>}
     </p>
 
@@ -74,9 +106,12 @@ const jsonLd = [
     {showYouTube && d.instagramUrl && (
       <p class="ig-links small"><a href={d.instagramUrl} rel="noopener" target="_blank"><Icon name="chat" size={16} /> Join the discussion on Instagram</a>{' · '}<a href={SITE.instagram} rel="noopener" target="_blank">Follow @wolff.logic</a></p>
     )}
+    {showToc && <Toc items={tocItems} />}
     {firstProduct && <EtsyCta product={firstProduct} />}
 
     <slot />
+
+    <FaqBlock items={d.faq} />
 
     {firstProduct && <EtsyCta product={firstProduct} variant="compact" />}
     {moreProducts.map((p) => <EtsyCta product={p} />)}
@@ -84,7 +119,7 @@ const jsonLd = [
 
     {d.sources.length > 0 && (
       <section>
-        <h2>Official sources</h2>
+        <h2 id="sources">Official sources</h2>
         <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.label}</a></li>)}</ul>
       </section>
     )}

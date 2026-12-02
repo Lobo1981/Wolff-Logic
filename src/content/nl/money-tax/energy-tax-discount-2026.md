@@ -19,6 +19,13 @@ sources:
   - label: "Rijksoverheid: how your energy bill is built up"
     url: "https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/opbouw-energierekening"
 draft: false
+faq:
+  - q: "How much is the vermindering energiebelasting in 2026?"
+    a: "<strong>€628.96</strong> a year including VAT, down €6.23 from €635.19 in 2025."
+  - q: "Do I need to apply for the energy tax discount?"
+    a: "No. Every home with an electricity connection and a residential function gets it automatically as a line on the energy bill. There is no income test."
+  - q: "What if I moved house during the year?"
+    a: "The discount is split pro rata between the two addresses, so check both bills. If the line is missing, call your energy supplier."
 ---
 
 The government gives you **€629 back on energy**, automatically. Every home in the Netherlands with an electricity connection gets a fixed discount on its energy bill: the **vermindering energiebelasting**, the energy tax reduction. It just appears on your bill. No forms, no application, no income test.

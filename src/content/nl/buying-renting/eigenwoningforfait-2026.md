@@ -17,6 +17,13 @@ sources:
   - label: "Consumentenbond: Eigenwoningforfait"
     url: "https://www.consumentenbond.nl/belastingaangifte/eigenwoningforfait"
 draft: false
+faq:
+  - q: "What is the eigenwoningforfait in 2026?"
+    a: "<strong>0.35%</strong> of your home's WOZ value for homes worth €75,000 to €1,350,000. Above that it is €4,725 plus 2.35% of the value above €1,350,000."
+  - q: "How much is the eigenwoningforfait on a €450,000 home?"
+    a: "<strong>€1,575</strong> is added to your income. With a mortgage, your interest deduction usually brings the net effect down to zero or below."
+  - q: "What if I have little or no mortgage?"
+    a: "The <em>Wet Hillen</em> lets you deduct <strong>71.867%</strong> of the difference in 2026. That percentage is being phased out, so mortgage-free owners pay a little more each year."
 ---
 
 You pay **tax on your own house**. In the Netherlands the tax office treats owning the home you live in as a source of income. It's called the **eigenwoningforfait**: a percentage of your home's WOZ value is added to your income every year. The bigger the house, the bigger the amount.

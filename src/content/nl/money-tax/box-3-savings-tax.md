@@ -22,6 +22,15 @@ sources:
   - label: "Raisin: Vermogensbelasting 2027 overview"
     url: "https://www.raisin.com/nl-nl/belasting/vermogensbelasting-2027/"
 draft: false
+faq:
+  - q: "How much can I save tax-free in the Netherlands in 2026?"
+    a: "<strong>€59,357</strong> per person, or <strong>€118,714</strong> with a fiscal partner. About €60,280 per person is expected for 2027."
+  - q: "What is the box 3 tax on €150,000 in savings?"
+    a: "For a single person in 2026, about <strong>€417</strong>: the assumed 1.28% return is €1,920, 60.43% of it falls above the allowance, and that is taxed at 36%."
+  - q: "Can I pay box 3 tax on my actual return?"
+    a: "Yes. If your real return was lower than the assumed one, the <strong>counter-proof</strong> (<em>tegenbewijs</em>) lets you pay on what you actually earned. From tax year 2025 it goes in your regular tax return."
+  - q: "Is the box 3 allowance being halved in 2027?"
+    a: "No. The plan to cut it to €30,846 was <strong>scrapped on 3 November 2026</strong>. The 2027 figures stay provisional until the Eerste Kamer votes in December."
 ---
 
 You have €120,000 in savings and investments. The Belastingdienst assumes you earned **€3,424** on it last year, and taxes you on that assumption, even if your investments had a bad year. That's **box 3** in a nutshell: it doesn't tax your wealth, it taxes a return it *assumes* you made.

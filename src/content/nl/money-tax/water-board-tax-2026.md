@@ -17,6 +17,13 @@ sources:
   - label: "Business.gov.nl: municipal and water authority taxes"
     url: "https://business.gov.nl/finance-and-taxes/filing-tax-returns/municipal-and-regional-water-authority-taxes/"
 draft: false
+faq:
+  - q: "How much is waterschapsbelasting in 2026?"
+    a: "On average <strong>€511</strong> a year for a family of four in an owned home, and about <strong>€213</strong> for a single person renting."
+  - q: "Why does a renter pay water board tax?"
+    a: "Every household pays for wastewater treatment and water management. Homeowners pay an extra part based on the WOZ value of their home."
+  - q: "Can I get a waiver for the water board tax?"
+    a: "On a low income you can ask for <em>kwijtschelding</em> from your water board or municipality. Paying in monthly instalments is usually possible too."
 ---
 
 You pay **€511 a year for rain**. It sounds like a joke, but it's real. The *waterschapsbelasting* is the tax your **water board** (*waterschap*) charges for keeping the Netherlands dry: pumping water, maintaining dikes, cleaning wastewater. Every household pays, based on the size of the household and, for owners, the value of the home.

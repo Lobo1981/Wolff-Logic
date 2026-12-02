@@ -16,6 +16,9 @@ const articleSchema = z.object({
   products: z.array(z.string()).default([]), // keys from PRODUCTS in src/config/site.ts
   affiliates: z.array(z.string()).default([]), // keys from AFFILIATES
   sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+  // 3-5 questions phrased the way people Google them. Shown at the end + FAQPage schema. Answers may use <strong>/<a>.
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  toc: z.boolean().optional(), // force the "In this guide" box on/off; default: on when the article has 4+ sections
   draft: z.boolean().default(false),
 });
 

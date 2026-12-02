@@ -17,6 +17,13 @@ sources:
   - label: "Belastingdienst: Gift tax rates 2026"
     url: "https://belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tarieven-schenkbelasting"
 draft: false
+faq:
+  - q: "How much can parents give a child tax-free in 2026?"
+    a: "<strong>€6,908</strong> per child per calendar year, and both parents together count as one giver. The expected 2027 amount is €7,088."
+  - q: "Is there a one-off tax-free gift for children?"
+    a: "Yes, once per child aged 18–40: <strong>€33,129</strong>, or <strong>€69,009</strong> for an expensive study. In that year it replaces the annual exemption. The old jubelton for a home was abolished in 2024."
+  - q: "How much gift tax does a child pay above the limit?"
+    a: "<strong>10%</strong> on the taxable part up to €158,669, and 20% above that. A €20,000 gift in 2026 means €1,309 tax, paid by the child."
 ---
 
 Your parents can give you **€6,908 tax-free** every year. In the Netherlands, gifts from parents to a child are exempt from gift tax up to that amount per child, per calendar year. Stay under the limit and there's no form to fill in.

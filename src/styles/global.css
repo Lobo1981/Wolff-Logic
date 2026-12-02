@@ -131,6 +131,22 @@ a.card:hover h4 { color: var(--gold-hi); }
 .tldr li strong { color: var(--gold-soft); }
 .tldr ul { margin: 0; padding-left: 20px; }
 .tldr li { margin: 4px 0; }
+.byline a { color: var(--gold-soft); }
+
+.toc { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 20px; margin: 24px 0; background: #141414; }
+.toc summary { cursor: pointer; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.1em; color: var(--gold); }
+.toc ol { margin: 10px 0 4px; padding-left: 22px; }
+.toc li { margin: 4px 0; }
+.toc li::marker { color: var(--gold); }
+.toc a { color: inherit; text-decoration: none; }
+.toc a:hover { color: var(--gold-soft); text-decoration: underline; }
+
+.faq details { border: 1px solid var(--line); border-radius: var(--radius); background: #141414; margin: 10px 0; padding: 0 18px; }
+.faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; list-style-position: outside; }
+.faq summary::marker { color: var(--gold); }
+.faq details[open] summary { color: var(--gold-soft); }
+.faq details > div { padding: 0 0 14px; }
+.prose h2[id], .faq { scroll-margin-top: 80px; }
 
 .cta { border: 1px solid rgba(212, 175, 55, 0.6); background: var(--accent-soft); border-radius: var(--radius); padding: 18px 22px; margin: 32px 0; }
 .cta .cta-title { margin: 0 0 6px; font-weight: 700; font-size: 1.15rem; line-height: 1.3; }

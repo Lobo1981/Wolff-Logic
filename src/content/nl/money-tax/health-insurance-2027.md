@@ -21,6 +21,15 @@ sources:
   - label: "Belastingdienst: Maximum income for zorgtoeslag"
     url: "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-inkomen-voor-zorgtoeslag"
 draft: false
+faq:
+  - q: "What is the eigen risico in 2027?"
+    a: "<strong>€400</strong>, up from €385 in 2026. It doesn't apply to GP visits, maternity care or children under 18."
+  - q: "When is the deadline to switch Dutch health insurance?"
+    a: "Take out the new policy by <strong>31 December 2026</strong>; it starts on 1 January. If you cancelled your old policy yourself by 31 December, you have until 31 January to choose a new one."
+  - q: "How much is Dutch health insurance per month in 2027?"
+    a: "About <strong>€169 a month</strong> on average for basic insurance. The cheapest and dearest basic policies differ by about €649 a year."
+  - q: "Do expats with the 30% ruling need Dutch health insurance?"
+    a: "Yes. Basic insurance is mandatory for everyone who lives here, or works here and pays Dutch payroll tax, also with the 30% ruling and on a temporary contract. Take it out within 4 months of arriving."
 ---
 
 Every year, you can switch Dutch health insurance until **31 December**. Your new policy then starts on 1 January. Premiums for 2027 are going up for everyone, and the gap between the cheapest and the most expensive basic policy is now about **€649 a year**. A good moment to check what you pay.

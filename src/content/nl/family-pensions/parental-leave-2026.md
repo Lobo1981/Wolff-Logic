@@ -17,6 +17,13 @@ sources:
   - label: "UWV: maximum daily wage"
     url: "https://www.uwv.nl/nl/premies-bedragen/maximum-dagloon"
 draft: false
+faq:
+  - q: "How much parental leave do you get in the Netherlands?"
+    a: "<strong>26 weeks</strong> per parent, per child, counted as 26 times your weekly working hours. You can take it until your child turns 8."
+  - q: "Is Dutch parental leave paid?"
+    a: "The first <strong>9 weeks</strong> are paid by the UWV at 70% of your daily wage, up to €216.94 a day from 1 July 2026, but only if taken in your child's first year. The other 17 weeks are unpaid unless your employer tops up."
+  - q: "How much notice do I need to give for parental leave?"
+    a: "At least <strong>2 months</strong>, in writing, stating the period, the hours per week and how you'll spread them."
 ---
 
 If you have a baby in the Netherlands, **both parents get 26 weeks of parental leave**, per child. It's called **ouderschapsverlof**, and you can take it until your child turns 8.

@@ -1,0 +1,12 @@
+---
+// "In this guide" jump list built from the article's ## headings (+ FAQ and sources when present).
+const { items } = Astro.props as { items: { slug: string; text: string }[] };
+---
+{items.length > 0 && (
+  <nav class="toc" aria-label="In this guide">
+    <details open>
+      <summary>In this guide</summary>
+      <ol>{items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+    </details>
+  </nav>
+)}

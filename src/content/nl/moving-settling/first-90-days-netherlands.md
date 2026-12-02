@@ -24,6 +24,15 @@ sources:
   - label: "IND: residence permits"
     url: "https://ind.nl/en"
 draft: false
+faq:
+  - q: "What should I do first when I move to the Netherlands?"
+    a: "Register at your municipality <strong>within 5 days</strong> of arriving if you stay more than 4 months. You get your BSN on the spot, and it unlocks DigiD, banking and health insurance."
+  - q: "Can I open a Dutch bank account without a BSN?"
+    a: "Yes, at ING, ABN AMRO and bunq: open first and add your BSN <strong>within 90 days</strong>. Rabobank and Knab ask for it upfront."
+  - q: "How long does DigiD take?"
+    a: "The activation code arrives by post <strong>within 3 working days</strong> after you apply; activate it within 21 days. Budget about a week from BSN to a working DigiD."
+  - q: "When do I need Dutch health insurance after moving?"
+    a: "Within <strong>4 months</strong> of becoming resident or starting work. Inside that window cover is backdated; after it, the CAK warning-and-fine process starts."
 ---
 
 You land at Schiphol with a suitcase, a foreign bank card and a phone on roaming. Ninety days later you need a Dutch number for everything: your salary lands on a Dutch IBAN, your rent goes by direct debit, your health insurer collects a premium, and the government only talks to you through **DigiD**.

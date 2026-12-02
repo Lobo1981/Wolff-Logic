@@ -18,6 +18,13 @@ sources:
   - label: "Raisin: Belastingtarieven en -schijven 2026"
     url: "https://www.raisin.com/nl-nl/belasting/belastingschijven-2026/"
 draft: false
+faq:
+  - q: "What are the Dutch income tax brackets in 2026?"
+    a: "<strong>35.75%</strong> up to €38,883, <strong>37.56%</strong> from €38,883 to €78,426, and <strong>49.5%</strong> above €78,426 (box 1, under AOW age)."
+  - q: "Is my whole salary taxed at 49.5% if I earn over €78,426?"
+    a: "No. Only the part above €78,426 is taxed at 49.5%. On a €100,000 salary the income tax before credits is about €39,432, roughly 39.4%."
+  - q: "Do high earners get the general tax credit?"
+    a: "No. The general tax credit is fully phased out at €78,426, the same point where the 49.5% rate starts."
 ---
 
 Earn over **€78,426**, and the tax office takes almost half. Dutch income tax is progressive: the more you earn, the higher the rate on each extra euro. Cross €78,426 in 2026 and every euro above it is taxed at **49.5%**. By then the general tax credit, worth up to €3,115, is gone too.

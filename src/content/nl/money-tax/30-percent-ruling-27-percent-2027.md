@@ -17,6 +17,15 @@ sources:
   - label: "Randstad: expatregeling (salary norms and transitional rules)"
     url: "https://www.randstad.nl/werkgevers/hr-wet-en-regelgeving/arbeidsvoorwaarden-en-belonen/belonen/expatregeling"
 draft: false
+faq:
+  - q: "Is the 30% ruling going to 27% in 2027?"
+    a: "Yes. From <strong>1 January 2027</strong> the maximum tax-free allowance drops from 30% to <strong>27%</strong>. People whose ruling started <strong>before 2024</strong> keep 30% until their term ends."
+  - q: "What is the 30% ruling salary norm in 2026?"
+    a: "<strong>€48,013</strong> taxable salary, or <strong>€36,497</strong> if you are under 30 with a master's degree. From 2027 the norm rises; the Belastingdienst publishes the exact figure in December."
+  - q: "How much does the drop to 27% cost me?"
+    a: "On a €70,000 salary about <strong>€789 a year</strong> (roughly €66 a month). If your taxable salary is above €78,426, the same cut costs about €1,040 a year."
+  - q: "How long does the 30% ruling last?"
+    a: "Up to <strong>5 years</strong>. You and your employer apply together, within 4 months of your start date to get it from day one."
 ---
 
 The **30% ruling is shrinking**. The ruling (officially the *expatregeling*) lets your employer pay up to 30% of your salary tax-free, as compensation for the extra costs of moving here to work. From **1 January 2027** the maximum becomes **27%**. It is granted for up to 5 years.

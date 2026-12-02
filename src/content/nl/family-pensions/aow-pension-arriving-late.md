@@ -17,6 +17,13 @@ sources:
   - label: "SVB: AOW pension rates"
     url: "https://www.svb.nl/en/aow-pension/aow-pension-rates/aow-pension-rates"
 draft: false
+faq:
+  - q: "How is the Dutch AOW pension built up?"
+    a: "You build <strong>2%</strong> of a full AOW for every year you live or work in the Netherlands, over the 50 years before your AOW age."
+  - q: "How much AOW do I get if I arrive at 35?"
+    a: "<strong>64%</strong> of a full pension: about <strong>€1,063.78</strong> gross a month for a single person, at the amounts from 1 July 2026."
+  - q: "Can I close my AOW gap?"
+    a: "Partly: voluntary AOW insurance with the SVB in some situations (strict deadlines), your employer pension, or tax-deductible <em>lijfrente</em> saving. Check your build-up at Mijn SVB with DigiD."
 ---
 
 The Netherlands has a state pension called the **AOW**. You build **2%** of a full AOW for every year you live here, and it takes **50 years** to reach 100%. Every year you weren't insured costs you 2%, for life. So the later you arrive, the smaller your AOW.

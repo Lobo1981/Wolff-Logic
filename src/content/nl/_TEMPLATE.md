@@ -19,6 +19,10 @@ affiliates: [] # keys from AFFILIATES, e.g. ["health-insurance", "bank"]
 sources:
   - label: "Belastingdienst: ..."
     url: "https://www.belastingdienst.nl/"
+faq: # 3-5 questions exactly as people Google them; short answers (1-3 sentences) with the number. Shown at the end + Google FAQ schema.
+  - q: "Question people search?"
+    a: "Direct answer with the <strong>number</strong> and the year."
+# toc: false # the 'In this guide' box shows automatically when the article has 4+ ## sections
 draft: true # set to false when you're ready to publish
 ---
 

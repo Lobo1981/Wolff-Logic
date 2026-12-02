@@ -19,6 +19,15 @@ sources:
     url: "https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/vrijstelling-overdrachtsbelasting"
   - label: "NHG: limits and costs"
     url: "https://www.nhg.nl/"
+faq:
+  - q: "What does k.k. mean on a Dutch house listing?"
+    a: "<em>Kosten koper</em>: the buyer pays the buying costs, typically <strong>2–6%</strong> of the price. Banks lend at most 100% of the home's value, so these costs come from your savings."
+  - q: "Who pays 0% transfer tax in 2026?"
+    a: "Buyers aged <strong>18–34</strong>, using the starter exemption for the first time, who will live in the home, with a value of at most <strong>€555,000</strong>. Otherwise it is 2% (own home) or 8% (not living in it)."
+  - q: "How much cash do I need to buy a €425,000 home?"
+    a: "Roughly <strong>€8,000</strong> as a 31-year-old starter, <strong>€16,500</strong> at 36, and about €40,300 as an investor, plus €3,000–€5,000 if you use a buying agent."
+  - q: "Are buying costs tax-deductible?"
+    a: "The financing costs (mortgage advice, valuation, NHG and the mortgage deed) generally are, in the year you buy. Transfer tax and the buying agent fee are not."
 ---
 
 You found a home listed at €425,000 **k.k.** and your bank approved a €425,000 mortgage. Good news, but you still need roughly **€8,000 to €17,000 in cash**. "k.k." stands for *kosten koper*, "buyer's costs", and in the Netherlands the buyer pays all of them. Dutch banks lend at most 100% of the home's value, so these costs come from your savings.

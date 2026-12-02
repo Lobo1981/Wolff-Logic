@@ -18,6 +18,13 @@ sources:
   - label: "Rijksoverheid: What is a heffingskorting?"
     url: "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/vraag-en-antwoord/inkomstenbelasting/wat-is-een-heffingskorting-en-welke-heffingskortingen-zijn-er"
 draft: false
+faq:
+  - q: "How much is the algemene heffingskorting in 2026?"
+    a: "Up to <strong>€3,115</strong> a year, in full up to an income of €29,736. At AOW age the maximum is €1,552."
+  - q: "At what income does the general tax credit disappear?"
+    a: "At <strong>€78,426</strong>. Above €29,736 it shrinks by 6.398% of every extra euro and reaches €0 exactly where the 49.5% rate starts."
+  - q: "Do I need to apply for the general tax credit?"
+    a: "No. If you are employed, your main employer applies it every month as the <em>loonheffingskorting</em>. Only one payer may do that, or you will have to pay some back after filing."
 ---
 
 The Dutch tax office knocks up to **€3,115 a year** off your tax. It's called the **algemene heffingskorting**, the general tax credit, and every taxpayer gets it. If you're employed, it's built into your salary: your main employer applies it every month (the *loonheffingskorting*), so you never see it as a separate payment. It's just lower tax.

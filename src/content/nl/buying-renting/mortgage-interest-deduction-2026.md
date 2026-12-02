@@ -19,6 +19,13 @@ sources:
   - label: "Raisin: Belastingtarieven en -schijven 2026"
     url: "https://www.raisin.com/nl-nl/belasting/belastingschijven-2026/"
 draft: false
+faq:
+  - q: "What is the maximum mortgage interest deduction rate in 2026?"
+    a: "<strong>37.56%</strong>, even if you pay 49.5% on the top slice of your income. Below €38,883 of income you deduct at 35.75%."
+  - q: "How do I calculate my net mortgage interest deduction?"
+    a: "(Mortgage interest − eigenwoningforfait) × 37.56%. On a €200,000 mortgage with €8,935 interest and a €180,000 WOZ value, that is about <strong>€3,119</strong> back."
+  - q: "Which mortgages qualify for the deduction?"
+    a: "Loans for buying, improving or maintaining your main home. For mortgages since 2013 you must repay in full within 30 years, at least annuity-style."
 ---
 
 Your mortgage deduction stops at **37.56%**. In the Netherlands you can deduct the interest on your mortgage from your taxable income (*hypotheekrenteaftrek*). But since 2014 the maximum deduction rate has been cut every year, and in 2026 it's capped at **37.56%**, the rate of the second tax bracket.
