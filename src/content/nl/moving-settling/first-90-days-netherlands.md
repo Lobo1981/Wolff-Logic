@@ -9,6 +9,7 @@ tldr:
   - "DigiD's activation code arrives by post <strong>within 3 working days</strong>; activate it <strong>within 21 days</strong>."
   - "Running costs in the first months: about <strong>€226 a month</strong> (insurance, internet, bank, prepaid mobile)."
 products: ["first-90-days-planner", "bureaucracy-deadline-tracker", "bank-account-comparison"]
+inlineProduct: "first-90-days-planner"
 affiliates: ["bank", "health-insurance"]
 sources:
   - label: "Government.nl: registering in the Personal Records Database (BRP)"
@@ -123,7 +124,10 @@ Two things change that number fast. **Zorgtoeslag**: on a low income it pays up 
 | Months 1–2 | Take out health insurance; apply for zorgtoeslag if you qualify; register with a GP (*huisarts*) | BSN, DigiD, IBAN |
 | Month 3 | Everything live: check allowances and direct debits | DigiD |
 
-> **Want it as a plan with your own dates?** The [First 90 Days Settlement Planner](https://www.etsy.com/listing/4598565482/first-90-days-settlement-planner-expat) turns this checklist into a week-by-week plan with every deadline and document.
+<aside class="cta">
+  <p>Want one place to track your deadlines and setup costs? The First 90 Days Settlement Planner is a downloadable workbook you can fill in as you go.</p>
+  <a class="btn" href="https://www.etsy.com/listing/4598565482/first-90-days-settlement-planner-expat" rel="noopener" target="_blank">Get the First 90 Days Planner on Etsy</a>
+</aside>
 
 ## 9. The deadlines that bite
 

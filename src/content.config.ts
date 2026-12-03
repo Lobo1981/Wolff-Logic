@@ -14,6 +14,7 @@ const articleSchema = z.object({
   instagramUrl: z.string().url().optional(), // the Reel; plays on the page after a tap (click-to-load, no cookies before that)
   mainVideo: z.enum(['youtube', 'instagram']).optional(), // which one plays on the page; default: YouTube if set, else Instagram
   products: z.array(z.string()).default([]), // keys from PRODUCTS in src/config/site.ts
+  inlineProduct: z.string().optional(), // a product whose CTA sits inside the article body; the layout then skips its automatic CTAs
   affiliates: z.array(z.string()).default([]), // keys from AFFILIATES
   sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
   // 3-5 questions phrased the way people Google them. Shown at the end + FAQPage schema. Answers may use <strong>/<a>.
