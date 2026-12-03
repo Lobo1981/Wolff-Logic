@@ -88,7 +88,7 @@ On a lower income you can get **zorgtoeslag** (healthcare allowance) from the Di
 - **With a partner:** up to **€270 a month** (€3,241 a year), with a combined income up to **€54,290**.
 - **Assets** (savings and investments) on 1 January 2027 must stay below **€119,122** single or **€158,748** together, a lot lower than before.
 
-> **Estimate your toeslagen:** the [Dutch Toeslagen Calculator 2026](https://www.etsy.com/listing/4599282204/dutch-toeslagen-calculator-2026) checks all four allowances (zorgtoeslag, huurtoeslag, kindgebonden budget and kinderopvangtoeslag) against your situation in one go.
+> **Estimate your toeslagen:** the [Dutch Toeslagen Calculator 2027](https://www.etsy.com/listing/4599282204/) checks whether you qualify for zorgtoeslag, huurtoeslag, kindgebonden budget and kinderopvangtoeslag and gives rough estimates (for huurtoeslag an indication band only).
 
 ## 6. How to switch (and the deadlines)
 
