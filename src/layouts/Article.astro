@@ -103,6 +103,8 @@ const jsonLd = [
       {d.draft && <strong> · DRAFT (not published)</strong>}
     </p>
 
+    {d.disclosure && <p class="disclosure"><strong>Advertentie / paid promotion:</strong> <Fragment set:html={d.disclosure} /> <a href="/disclaimer/">How we make money</a>.</p>}
+
     <TldrBox items={d.tldr} year={d.taxYear} />
     {showYouTube && <VideoEmbed id={d.youtubeId!} title={d.title} />}
     {showInstagram && <InstagramEmbed url={d.instagramUrl!} title={d.title} />}

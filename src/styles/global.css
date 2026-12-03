@@ -181,6 +181,8 @@ a.card:hover h4 { color: var(--gold-hi); }
 .ig-links { text-align: center; margin: 0 0 24px; }
 .ig-links .icon { vertical-align: -3px; }
 
+.disclosure { font-size: 0.9rem; color: var(--muted); border-left: 3px solid var(--gold); padding: 8px 12px; margin: 0 0 20px; background: rgba(212, 175, 55, 0.06); }
+.disclosure strong { color: var(--gold-soft); }
 .disclaimer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; }
 
 .prose table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95rem; display: block; overflow-x: auto; }

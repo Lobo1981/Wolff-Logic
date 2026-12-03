@@ -16,6 +16,7 @@ const articleSchema = z.object({
   products: z.array(z.string()).default([]), // keys from PRODUCTS in src/config/site.ts
   inlineProduct: z.string().optional(), // a product whose CTA sits inside the article body; the layout then skips its automatic CTAs
   affiliates: z.array(z.string()).default([]), // keys from AFFILIATES
+  disclosure: z.string().optional(), // paid-promotion notice shown under the byline, before any affiliate link (e.g. Action requires it)
   sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
   // 3-5 questions phrased the way people Google them. Shown at the end + FAQPage schema. Answers may use <strong>/<a>.
   faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
