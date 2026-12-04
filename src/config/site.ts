@@ -151,6 +151,14 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
 
 // Affiliates. Leave url empty until you're approved; empty entries are hidden automatically.
 export const AFFILIATES: Record<string, { title: string; url: string; blurb: string; cta: string }> = {
+  'esim': {
+    title: 'Mobile data from the moment you land',
+    // Simbye via Awin (mid 107814). Terms: no prices or "free" claims, no paid search,
+    // only Simbye-issued codes, never pitch their numbers for verification codes/sign-ups.
+    url: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173677&campaign=&clickref=affiliate-box&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fsimbye.com%2F&platform=pl',
+    blurb: 'A Simbye travel eSIM installs before you fly and covers data until your Dutch SIM is sorted.',
+    cta: 'See Simbye eSIMs',
+  },
   'health-insurance': {
     title: 'Compare Dutch health insurance',
     url: '', // Independer / Zorgwijzer via Daisycon or TradeTracker
