@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config/site';
+---
+<Base title="Contact Wolff Logic" description="How to reach Wolff Logic: corrections, reader questions, and partnership or affiliate enquiries.">
+  <div class="prose">
+    <h1>Contact {SITE.name}</h1>
+    <p>Email is the fastest way to reach us. We usually reply within a few working days.</p>
+    {SITE.contactEmail && (
+      <p><strong>Email:</strong> <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+    )}
+
+    <h2>What to contact us about</h2>
+    <ul>
+      <li><strong>Corrections.</strong> Spotted an outdated rate, deadline or rule? Tell us the page and, if you can, the official source. We fix errors quickly.</li>
+      <li><strong>Reader questions and topic ideas.</strong> We can't give personal tax or legal advice, but your questions shape the next guides.</li>
+      <li><strong>Partnerships.</strong> Brands, affiliate programmes and media: we work with services that genuinely help expats settling in the Netherlands. Paid content and affiliate links are always labelled, see the <a href="/disclaimer/">disclosure</a>.</li>
+      <li><strong>Etsy planners.</strong> Questions about a planner or calculator you bought? Message us through the <a href={SITE.etsyShop}>Etsy shop</a> or by email.</li>
+    </ul>
+
+    <h2>Find us elsewhere</h2>
+    <ul>
+      <li>Instagram: <a href={SITE.instagram} rel="me">@wolff.logic</a></li>
+      {SITE.youtube && <li>YouTube: <a href={SITE.youtube} rel="me">Wolff Logic</a></li>}
+      {SITE.facebook && <li>Facebook: <a href={SITE.facebook} rel="me">Wolff Logic</a></li>}
+    </ul>
+
+    <p class="small muted">Wolff Logic publishes general information about Dutch rules, not personal tax, legal or financial advice. More about who we are and how we research: <a href="/about/">About</a>.</p>
+  </div>
+</Base>
