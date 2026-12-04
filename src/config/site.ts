@@ -154,9 +154,9 @@ export const AFFILIATES: Record<string, { title: string; url: string; blurb: str
   'esim': {
     title: 'Mobile data from the moment you land',
     // Simbye via Awin (mid 107814). Terms: no prices or "free" claims, no paid search,
-    // only Simbye-issued codes, never pitch their numbers for verification codes/sign-ups.
-    url: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173677&campaign=&clickref=affiliate-box&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fsimbye.com%2F&platform=pl',
-    blurb: 'A Simbye travel eSIM installs before you fly and covers data until your Dutch SIM is sorted.',
+    // only Simbye-issued codes (ours: WOLFFLOGIC15, 20% group since 2026-12-04), never pitch their numbers for verification codes/sign-ups.
+    url: 'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173677&campaign=&clickref=affiliate-box&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FWOLFFLOGIC15&platform=pl',
+    blurb: 'A Simbye travel eSIM installs before you fly and covers data until your Dutch SIM is sorted. Reader code WOLFFLOGIC15: 15% off any eSIM.',
     cta: 'See Simbye eSIMs',
   },
   'health-insurance': {

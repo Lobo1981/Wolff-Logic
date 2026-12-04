@@ -11,7 +11,7 @@ tldr:
 products: ["first-90-days-planner", "bureaucracy-deadline-tracker", "bank-account-comparison"]
 inlineProduct: "first-90-days-planner"
 affiliates: ["esim", "bank", "health-insurance"]
-disclosure: "this guide contains an affiliate link to Simbye (travel eSIMs). If you buy through it, Wolff Logic earns a commission at no extra cost to you."
+disclosure: "this guide contains an affiliate link and reader code for Simbye (travel eSIMs). If you buy through them, Wolff Logic earns a commission at no extra cost to you."
 sources:
   - label: "Government.nl: registering in the Personal Records Database (BRP)"
     url: "https://www.government.nl/documents/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident"
@@ -89,7 +89,7 @@ All 2027 premiums, the eigen risico and how switching works: [Dutch Health Insur
 
 The Netherlands has no SIM-registration law, so a prepaid SIM works instantly. It's the right first move, because a cheap contract has to wait for your bank account anyway.
 
-- **Before you fly: a travel eSIM for mobile data.** Your home plan's roaming can be expensive outside the EU, and you need maps, banking apps and email from the moment you land. A travel eSIM is installed on your phone before departure and works as soon as you switch it on at Schiphol, next to your own SIM. A provider such as <a href="https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173677&campaign=&clickref=first-90-days&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fsimbye.com%2F&platform=pl" rel="sponsored noopener" target="_blank">Simbye (affiliate link)</a> sells data plans for the Netherlands. It's a bridge for the first days, not a replacement for a Dutch number: check your phone supports eSIM first.
+- **Before you fly: a travel eSIM for mobile data.** Your home plan's roaming can be expensive outside the EU, and you need maps, banking apps and email from the moment you land. A travel eSIM is installed on your phone before departure and works as soon as you switch it on at Schiphol, next to your own SIM. A provider such as <a href="https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173677&campaign=&clickref=first-90-days&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fsimbye.com%2Fdiscount%2FWOLFFLOGIC15&platform=pl" rel="sponsored noopener" target="_blank">Simbye (affiliate link)</a> sells data plans for the Netherlands; with the reader code **WOLFFLOGIC15** you get 15% off any eSIM (not valid on phone numbers or top-ups). It's a bridge for the first days, not a replacement for a Dutch number: check your phone supports eSIM first.
 - **Day one: a prepaid SIM.** Sold at Schiphol, supermarkets and phone shops, on your passport alone. Bundles cost about **€10–15 a month**. You have a Dutch +31 number within an hour.
 - **Once your IBAN exists: a SIM-only contract.** Much cheaper per gigabyte, from about **€6–8 a month**, mostly cancellable monthly. They need a Dutch IBAN and usually a BSN. You can keep your prepaid number.
 - **EU roaming is included** at domestic rates on every Dutch plan, within fair-use limits.
