@@ -102,6 +102,8 @@ The Netherlands has no SIM-registration law, so a prepaid SIM works instantly. I
 - **What it costs:** roughly **€35–45 a month** for a standard package (lower promotional prices in the first months). Contracts run for at most 2 years.
 - **Order the day you have an address.** The queue starts when you order, not when you move in.
 
+**Moving into an empty home?** Many Dutch rentals come *kaal* (no floors, no lights, no curtains). What to buy for night one, week one and month one, and what the landlord's furniture can cost you in service charges: [First Dutch Apartment on a Budget](/nl/moving-settling/first-apartment-on-a-budget/).
+
 ## 7. Worked example: what the first 90 days cost
 
 A single expat, no healthcare used, standard choices. Running costs only; the BSN and DigiD are free.

@@ -68,6 +68,8 @@ Buy these before or on moving day. Everything else can wait a week.
 | Phone charger and an extension lead | Sockets are often in the wrong place | Action store or supermarket |
 | Basic toolkit: screwdriver, tape, a few hooks | For the lamp, the curtain rail and the bed | DIY shop or Action store |
 
+**No home internet yet?** A new connection can take 1–3 weeks, so your phone is your only link to the bank, the landlord and the municipality at first. How to have mobile data from the day you land, and when to switch to a cheap Dutch SIM: [phone and internet in First 90 Days in the Netherlands](/nl/moving-settling/first-90-days-netherlands/#5-sim-and-mobile-prepaid-on-day-one-contract-once-you-have-an-iban).
+
 ## 4. Week one: kitchen and cleaning
 
 - **Kitchen:** one pan, one frying pan, a knife, a chopping board, plates, cutlery, glasses, a kettle. The <a href="https://www.awin1.com/cread.php?awinmid=25288&awinaffid=3173677&campaign=&clickref=first-apartment&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fshop.action.com%2Fnl-nl%2Fc%2Fkeuken&platform=pl" rel="sponsored noopener" target="_blank">Action webshop kitchen range</a> has crockery and cutlery sets and bins; smaller items are mostly in the stores.
