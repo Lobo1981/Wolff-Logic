@@ -9,6 +9,7 @@ tldr:
   - "The landlord's curtains, floors and furniture can cost you a monthly <strong>usage fee</strong> in the service costs."
   - "Buy for <strong>night one</strong> first: bed, light, curtains, a towel. Big furniture can wait for second-hand."
 products: ["moving-checklist-bundle", "cost-of-living-calculator"]
+instagramUrl: "https://www.instagram.com/reel/DggKLKGsr_q/"
 affiliates: []
 disclosure: "this guide contains affiliate links to the Action webshop. If you buy through them, Wolff Logic earns a small commission at no extra cost to you."
 sources:
