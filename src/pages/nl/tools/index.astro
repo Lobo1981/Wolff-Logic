@@ -31,7 +31,7 @@ const groups = (Object.keys(PRODUCT_GROUPS) as ProductGroup[])
           <h3>{g.title}</h3>
           <div class="grid">
             {g.items.map((p) => (
-              <a class="card" href={p.url} rel="noopener" target="_blank"><h4>{p.title}</h4><p>{p.blurb}</p></a>
+              <a class="card" href={p.url} rel="noopener" target="_blank"><h4>{p.title}</h4><p>{p.blurb}{p.price && <> · <strong>{p.price}</strong></>}</p></a>
             ))}
           </div>
         </section>
