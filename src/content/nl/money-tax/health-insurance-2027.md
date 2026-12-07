@@ -14,6 +14,8 @@ affiliates: ["health-insurance"]
 sources:
   - label: "Rijksoverheid: Switching health insurer (overstappen zorgverzekeraar)"
     url: "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/overstappen-zorgverzekeraar"
+  - label: "Rijksoverheid: Which policies do insurers offer (polissen zorgverzekeraar)"
+    url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/polissen-zorgverzekeraar"
   - label: "Consumentenbond: Health insurance 2027, premiums rise sharply"
     url: "https://www.consumentenbond.nl/zorgverzekering/zorgverzekeringen-2027-zorgpremies-stijgen-fors"
   - label: "Belastingdienst: Lower asset limits for zorgtoeslag from 2027"
@@ -53,8 +55,10 @@ What differs between insurers is the **policy type**:
 | Policy type | What it means |
 |---|---|
 | *Naturapolis* (in-kind) | Full cover at providers the insurer has a contract with; less for others |
-| *Restitutiepolis* (refund) | Free choice of provider, reimbursed up to market rates; usually the most expensive |
-| *Budget / selectiepolis* | Cheapest, but a short list of contracted providers |
+| *Combinatiepolis* (combination policy) | Covers contracted care for some treatments and reimburses care for others. If you use a provider without a contract, how much you get back depends on the treatment and the policy terms. |
+| *Budgetpolis* (restricted naturapolis) | A naturapolis with stricter conditions: fewer contracted providers, or lower reimbursement outside them. Often cheaper, but not automatically the cheapest. |
+
+Before switching, check whether your provider is contracted for the care you need and how much the policy reimburses if they aren't.
 
 ## 3. The eigen risico: what you pay yourself first
 
