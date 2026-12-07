@@ -10,6 +10,7 @@ tldr:
   - "The catch: the average daycare already charges about <strong>€11.82 an hour</strong>, above the cap. You pay the gap yourself."
 products: ["childcare-cost-calculator", "toeslagen-planner", "maternity-leave-planner"]
 inlineProduct: "childcare-cost-calculator"
+instagramUrl: "https://www.instagram.com/reel/DgnWytTxa1U/"
 affiliates: []
 sources:
   - label: "Belastingdienst: Maximum hourly rate for kinderopvangtoeslag"
