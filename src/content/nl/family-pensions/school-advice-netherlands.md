@@ -3,6 +3,7 @@ title: "School Advice in the Netherlands: At 12, Your Child Gets Sorted into VMB
 description: "In group 8 every child gets a schooladvies: VMBO, HAVO or VWO. The 2026-27 dates, why the doorstroomtoets can only raise it, and the expat school choice."
 published: 2026-12-08
 taxYear: 2027
+yearLabel: "School year 2026-27"
 tldr:
   - "Provisional schooladvies: <strong>10–31 January 2027</strong>. The school tells you which level fits your child."
   - "Doorstroomtoets: <strong>25 January–12 February 2027</strong>. A higher test result raises the advice; it never lowers it."

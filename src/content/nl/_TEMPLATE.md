@@ -6,6 +6,7 @@ title: "Dutch [Topic] 2026: [The Exact Question People Google]?"
 description: "Max ~155 characters. Answer the question + one hook number. This is the grey text in Google results."
 published: 2026-12-01
 taxYear: 2026
+# yearLabel: "School year 2026-27" # optional: replaces "Figures for tax year …"; use false to hide it
 tldr:
   - "The single most important number, in <strong>bold</strong>."
   - "Who qualifies / the limit."

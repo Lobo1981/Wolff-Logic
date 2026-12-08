@@ -9,6 +9,8 @@ const articleSchema = z.object({
   published: z.coerce.date(),
   updated: z.coerce.date().optional(),
   taxYear: z.number().default(2026),
+  // Optional: replaces the 'Figures for tax year …' label (e.g. 'School year 2026-27'), or false to hide it for non-tax articles.
+  yearLabel: z.union([z.string(), z.literal(false)]).optional(),
   tldr: z.array(z.string()).min(2).max(5), // the key-numbers box
   youtubeId: z.string().optional(), // e.g. "dQw4w9WgXcQ" from a Shorts URL
   instagramUrl: z.string().url().optional(), // the Reel; plays on the page after a tap (click-to-load, no cookies before that)
