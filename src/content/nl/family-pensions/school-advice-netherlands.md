@@ -16,6 +16,8 @@ sources:
     url: "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027"
   - label: "Rijksoverheid: Admission to secondary school based on the final schooladvies (in Dutch)"
     url: "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies"
+  - label: "Rijksoverheid: When does my child not have to take the doorstroomtoets? (in Dutch)"
+    url: "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken"
   - label: "Rijksoverheid: Approved doorstroomtoetsen (in Dutch)"
     url: "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toegestane-doorstroomtoetsen-basisschool"
   - label: "Government.nl: Costs of primary school"
@@ -31,7 +33,7 @@ faq:
   - q: "Can the advice go down after the doorstroomtoets?"
     a: "No. If the test advice is higher, the school raises the advice, unless it explains why that isn't in your child's interest. If the test advice is lower, the advice stays as it was."
   - q: "Does my child have to take the doorstroomtoets?"
-    a: "Yes. It's compulsory for every group 8 pupil, in Dutch language and arithmetic. The school picks the test; you don't."
+    a: "Usually, yes: it's a required test in Dutch language and arithmetic, and the school picks which one. A child who has been in the Netherlands for four years or less and doesn't yet have enough Dutch can be exempted by the school board after consulting you; they may still take it, and if they skip it, the primary school's advice guides admission."
   - q: "My child goes to an international school. Do they get a schooladvies?"
     a: "No. The schooladvies is part of the Dutch system only. International schools follow their own curriculum (IB, British) and don't stream children at twelve."
   - q: "Is Dutch public school really free?"
@@ -71,7 +73,9 @@ That's what parents argue about: the routes lead to genuinely different places, 
 
 ## 3. The doorstroomtoets: it can only raise the advice
 
-Every group 8 pupil takes a compulsory national test, the *doorstroomtoets*, in Dutch language and arithmetic. Parents still call it "the Cito test", but that's no longer its name. Each school picks one approved test for all its pupils. For 2026-27 those are the Dia-toets, the IEP-doorstroomtoets, Cito's *Leerling in beeld* doorstroomtoets, the Route 8-doorstroomtoets and the government's own DOE-toets.
+Group 8 pupils usually have to take a national test, the *doorstroomtoets*, in Dutch language and arithmetic. Parents still call it "the Cito test", but that's no longer its name. Each school picks one approved test for all its pupils. For 2026-27 those are the Dia-toets, the IEP-doorstroomtoets, Cito's *Leerling in beeld* doorstroomtoets, the Route 8-doorstroomtoets and the government's own DOE-toets.
+
+If your child has been in the Netherlands for four years or less and doesn't yet have enough Dutch, the school board can exempt them after consulting you. They may still take the test. If they skip it under this exemption, their primary school's advice guides admission. See the Rijksoverheid page [When does my child not have to take the doorstroomtoets?](https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken) (in Dutch).
 
 The test gives a *toetsadvies*, and this is the rule that matters:
 

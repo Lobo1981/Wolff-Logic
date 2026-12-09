@@ -34,7 +34,7 @@ faq:
   - q: "I am Dutch and moved abroad. Am I free of Dutch inheritance tax?"
     a: "Not for <strong>10 years</strong>. A Dutch national who emigrates is treated as still living in the Netherlands for inheritance and gift tax for 10 years after leaving."
   - q: "Can my parents gift me money instead, to avoid the tax?"
-    a: "Within the gift exemptions, yes: <strong>€6,908</strong> a year tax-free per child in 2026, plus a one-off €33,129 for a child aged 18–40. Above that, gift tax applies at the same 10%/20% rates."
+    a: "Within the gift exemptions, yes: <strong>€6,908</strong> a year tax-free per child in 2026. Once, a child aged 18–40 can instead receive <strong>€33,129</strong> tax-free; in that year it replaces the €6,908, and the child must claim it in a gift-tax return. Above the exemptions, gift tax applies at the same 10%/20% rates. A gift made within 180 days before the giver's death can still count towards the inheritance, with some exceptions."
 ---
 
 You grew up in the house. Your parent lived there for decades. When you inherit it, the house is yours, and so is a tax bill of **€58,887**. Dutch inheritance tax (*erfbelasting*) doesn't care that it's the family home: it taxes the value, and Dutch houses are valuable. The catch is that a house isn't cash. You can inherit a valuable home without having the money to pay the tax on it.
@@ -122,5 +122,5 @@ For gift tax, both parents count as one giver, even after a divorce. The one-off
 1. **Work out the taxable amount:** WOZ value, minus the remaining mortgage, minus the heir's exemption.
 2. **Note the 20-month deadline.** The return is due 20 months after the death, and interest runs from then.
 3. **Short of cash? Ask for extra time early,** in writing, before the payment date. It isn't free.
-4. **Parents still alive? Talk about gifts.** €6,908 a year, every year, plus the one-off €33,129, moves real money out of the estate.
+4. **Parents still alive? Talk about gifts.** €6,908 a year, every year, moves money out of the estate over time. Once, a child aged 18–40 can receive €33,129 instead of the €6,908 for that year, claimed in a gift-tax return. A gift made within 180 days before the giver's death can still count as part of the inheritance, with some exceptions (a claimed one-off exemption is one of them).
 5. **Deceased or heir abroad? Check both countries.** The 10-year rule and double-taxation rules can change the answer completely.
