@@ -8,7 +8,7 @@ tldr:
   - "First rabies jab at <strong>12 weeks old or older</strong>, then wait <strong>21 days</strong> — so the youngest your pet can enter is <strong>15 weeks</strong>."
   - "From a <strong>high-risk (unlisted) country</strong>: a rabies blood test at least <strong>30 days</strong> after the jab, result at least <strong>0.5 IU/ml</strong>, then a <strong>90-day wait</strong> — at least <strong>7 months</strong> old."
   - "Staying more than 3 months? A vet must <strong>register your dog within 2 weeks</strong> of arrival."
-# instagramUrl: add after the Reel posts (Thu 17 Dec 2026, 10:00) — no Reel URL exists yet
+instagramUrl: "https://www.instagram.com/reel/DhC0Z-TogOs/"
 products: ["pet-relocation-planner"]
 inlineProduct: "pet-relocation-planner"
 affiliates: []
