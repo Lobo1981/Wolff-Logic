@@ -154,7 +154,7 @@ export const PRODUCTS: Record<string, { title: string; url: string; price?: stri
   'driving-licence-exchange': { group: 'moving', title: 'Dutch Driving Licence Exchange Tracker',
     url: 'https://www.etsy.com/listing/4599258515/dutch-driving-licence-exchange-tracker',
     price: '€4.95',
-    blurb: 'Your foreign licence is valid 185 days after registration. Route finder, personal deadline, 2026 costs and the exchangeable-country list.' },
+    blurb: 'Non-EU/EFTA licence? You can drive for 185 days after moving here. Route finder, personal deadline, 2027 costs and the exchangeable-country list.' },
   'document-organizer': { group: 'moving', title: 'Expat Document Organizer',
     url: 'https://www.etsy.com/listing/4598564530/expat-document-organizer-paper-trail-kit',
     price: '€4.95',
