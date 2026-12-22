@@ -11,7 +11,8 @@ tldr:
 # youtubeId: "PASTE_SHORTS_ID"
 # instagramUrl: "https://www.instagram.com/reel/XXXX/"
 products: ["kosten-koper-calculator"]
-affiliates: ["mortgage-advice", "wise", "bank"]
+affiliates: ["mortgage-advice", "wise", "bank"] # has a Wise link: never send Instagram traffic to this page (Wise rule)
+disclosure: "This guide contains an affiliate link to Wise. If you sign up through it, Wolff Logic may earn a commission at no extra cost to you."
 sources:
   - label: "Belastingdienst: overdrachtsbelasting rates"
     url: "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/overdrachtsbelasting/tarieven_overdrachtsbelasting"

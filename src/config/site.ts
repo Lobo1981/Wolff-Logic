@@ -204,10 +204,12 @@ export const AFFILIATES: Record<string, { title: string; url: string; blurb: str
     cta: 'Get advice',
   },
   'wise': {
-    title: 'Move money into euros cheaply',
-    url: '',
-    blurb: 'Send your deposit from abroad at the mid-market rate.',
-    cta: 'Open Wise',
+    // Wise via Partnerize. Text and disclosures approved by Wise 2026-12-22: don't reword without asking partnerwise@wise.com.
+    // SEO pages only: never use on a page that Instagram (Reel, bio, DM keyword) sends people to. No fee, rate or bank-comparison claims.
+    title: 'Moving money between countries',
+    url: 'https://wise.prf.hn/click/camref:1101l6zv2r',
+    blurb: 'Wise lets you send money internationally and hold over 40 currencies in one account.',
+    cta: 'Visit Wise',
   },
   'bank': {
     title: 'Open a Dutch bank account in English',
